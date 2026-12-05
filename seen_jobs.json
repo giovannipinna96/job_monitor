@@ -6,10 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "adda4e20cbb2590e": {
-        "title": "Startup Partnerships Lead",
-        "seen": "2026-09-05T05:15:39.598740"
-      },
       "48a685bdf61c2d28": {
         "title": "Engineering Manager, GRC Platform",
         "seen": "2026-09-05T19:56:47.726693"
@@ -4141,20 +4137,32 @@
       "029de425165cdbeb": {
         "title": "Strategy & Operations, Public Benefit",
         "seen": "2026-12-05T01:11:48.694675"
+      },
+      "eb535a1ef492d700": {
+        "title": "Corporate Development Lead, Life Sciences",
+        "seen": "2026-12-05T09:32:07.754882"
+      },
+      "bfe92c106945b5e9": {
+        "title": "Global Partner Community & Engagement Lead",
+        "seen": "2026-12-05T09:32:07.755123"
+      },
+      "b1f9f7fc621c79a8": {
+        "title": "Procurement Operations Business Partner, R&D Operations",
+        "seen": "2026-12-05T09:32:07.755351"
+      },
+      "16f2f24caaf378de": {
+        "title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+        "seen": "2026-12-05T09:32:07.755414"
+      },
+      "b0f0c2f2eeade8be": {
+        "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+        "seen": "2026-12-05T09:32:07.755549"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "343e0c498f3c4ad0": {
-        "title": "Product Manager, Statsig",
-        "seen": "2026-09-05T05:15:42.039242"
-      },
-      "3a3f40af178f9237": {
-        "title": "Systems Software Engineer, Management Plane",
-        "seen": "2026-09-05T09:12:59.210481"
-      },
       "0110eddce6768f5a": {
         "title": "Software Engineer, Cloud Agents",
         "seen": "2026-09-05T12:55:23.508630"
@@ -9842,6 +9850,22 @@
       "cd4a1c231e558fb7": {
         "title": "Strategic Intelligence Analyst, Weapons and Violent Activities",
         "seen": "2026-12-05T01:11:59.404902"
+      },
+      "b868036be18d9008": {
+        "title": "Manufacturing Test Engineer",
+        "seen": "2026-12-05T09:32:10.295977"
+      },
+      "65b944a3effc0ae7": {
+        "title": "Senior Support Engineer - Singapore",
+        "seen": "2026-12-05T09:32:11.889127"
+      },
+      "25a8e0b59bc7363b": {
+        "title": "Software Engineer, HSM Infrastructure Security, Consumer Devices",
+        "seen": "2026-12-05T09:32:13.401055"
+      },
+      "f228d7dbd168f0a0": {
+        "title": "Technical Program Manager, Infrastructure Systems & Tooling",
+        "seen": "2026-12-05T09:32:14.956040"
       }
     }
   },
@@ -15091,6 +15115,34 @@
       "efc42bbeed3e60b3": {
         "title": "Sr. Solutions Architect",
         "seen": "2026-12-05T01:12:05.659515"
+      },
+      "d71ba9461d94758a": {
+        "title": "Executive Assistant",
+        "seen": "2026-12-05T09:32:17.057832"
+      },
+      "fd428a686ef91395": {
+        "title": "Forward Deployed Engineer",
+        "seen": "2026-12-05T09:32:17.057902"
+      },
+      "c5280fbc91bfd78a": {
+        "title": "Senior Solutions Engineer",
+        "seen": "2026-12-05T09:32:18.524692"
+      },
+      "0078f37d5b48b3a1": {
+        "title": "Solutions Architect",
+        "seen": "2026-12-05T09:32:19.985209"
+      },
+      "cd99f8817a8942a1": {
+        "title": "Sr. Delivery Solutions Architect",
+        "seen": "2026-12-05T09:32:19.985529"
+      },
+      "d31f6051920334e8": {
+        "title": "Sr. Staff Software Engineer — Observability, Insights & Governance",
+        "seen": "2026-12-05T09:32:19.985775"
+      },
+      "7c9220b36f215418": {
+        "title": "Staff Developer Advocate",
+        "seen": "2026-12-05T09:32:21.479689"
       }
     }
   },
@@ -15101,26 +15153,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "ad93e85e81db43e2": {
-        "title": "Director of Architecture - Data and AI",
-        "seen": "2026-09-05T05:15:52.264642"
-      },
-      "9d81da26006b55f0": {
-        "title": "Associate Relationship Banker - Indianapolis/Greenwood Areas - Indy Southeast",
-        "seen": "2026-09-05T05:15:53.827465"
-      },
-      "cb9c1d08c4f17d0c": {
-        "title": "Compensation Analytics Vice President, Global Compensation",
-        "seen": "2026-09-05T05:15:53.827723"
-      },
-      "41bbc116abbd3cac": {
-        "title": "Audio Visual, Collaboration & Technical - Product Management, Vice President",
-        "seen": "2026-09-05T05:15:53.828319"
-      },
-      "aa86a3ddb05f83a4": {
-        "title": "Sr Lead Infrastructure Engineer",
-        "seen": "2026-09-05T09:13:10.966522"
-      },
       "320a6855ef97d36f": {
         "title": "Product Controller - Payments External Reporting - Associate",
         "seen": "2026-09-05T15:47:09.352836"
@@ -60584,6 +60616,50 @@
       "a327f00930c7baad": {
         "title": "U.S. Private Bank - Lending Specialist - Vice President",
         "seen": "2026-12-05T01:12:24.351101"
+      },
+      "dac64ef5003ade88": {
+        "title": "Lead Software Engineer- DBA, PostgreSQL",
+        "seen": "2026-12-05T09:32:29.668578"
+      },
+      "f9b7caed08576b81": {
+        "title": "Part Time (20 Hours) Associate Banker, Sierra and Slover Branch, Fontana, CA",
+        "seen": "2026-12-05T09:32:31.132733"
+      },
+      "a828698853b54986": {
+        "title": "Part Time (20 Hour) Associate Banker, H Street Branch, Chula Vista, CA",
+        "seen": "2026-12-05T09:32:31.132938"
+      },
+      "9e9e3645ad525cb7": {
+        "title": "Part Time (30 Hours) Associate Banker, Redlands and Palm Branch, Redlands CA Bilingual Spanish Required",
+        "seen": "2026-12-05T09:32:31.132973"
+      },
+      "9928dc90d6a489af": {
+        "title": "Part Time (30 Hours) Associate Banker Stoneridge Towne Center, Moreno Valley, CA Bilingual Spanish Required",
+        "seen": "2026-12-05T09:32:31.133001"
+      },
+      "22115fcd9d0e5a37": {
+        "title": "Associate Banker, 20 Hours, Summerville, SC - Nexton Branch",
+        "seen": "2026-12-05T09:32:31.133036"
+      },
+      "877385cfcad5aeda": {
+        "title": "Private Client Banker - Sacramento East Market - Elk Grove, CA",
+        "seen": "2026-12-05T09:32:31.133071"
+      },
+      "4f59f500657ef1cd": {
+        "title": "Private Client Banker - Sierra Mountain Market - Folsom, CA",
+        "seen": "2026-12-05T09:32:31.133122"
+      },
+      "c5c2995a65a0b351": {
+        "title": "Part Time (30 Hours) Associate Banker, Beaumont, CA - Beaumont Highland Springs Branch",
+        "seen": "2026-12-05T09:32:32.611024"
+      },
+      "d0b59da910227f8f": {
+        "title": "Relationship Banker - Pilot Butte Branch - Bend, OR",
+        "seen": "2026-12-05T09:32:32.611257"
+      },
+      "48b4499c9a9cac79": {
+        "title": "Associate Banker, 30 Hours, Philadelphia, PA Area - Multiple Locations",
+        "seen": "2026-12-05T09:32:32.611329"
       }
     }
   },
@@ -94086,36 +94162,32 @@
       "d0c1210e89f3cf1d": {
         "title": "Sr. Product Manager - Technical, QuBIT",
         "seen": "2026-12-05T01:13:00.801525"
+      },
+      "03c9e8b2846cd14a": {
+        "title": "Commodity Manager, Devices Supply Chain & Logistics",
+        "seen": "2026-12-05T09:32:45.297240"
+      },
+      "e84774ed2ed3a105": {
+        "title": "Area Maintenance Manager",
+        "seen": "2026-12-05T09:32:46.802385"
+      },
+      "039ab4edf410060c": {
+        "title": "Principal Product Manager - Technical, AWS Insights and Optimizations, AWS Insights and Optimizations",
+        "seen": "2026-12-05T09:32:48.279507"
+      },
+      "b7e022ec393a5f99": {
+        "title": "Capital Planning Manager, International Capital Operations",
+        "seen": "2026-12-05T09:32:48.279726"
+      },
+      "75827b00e0bea40c": {
+        "title": "Certified Pharmacy Technician, Amazon Pharmacy",
+        "seen": "2026-12-05T09:32:49.739219"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "1a75d4548c40fa96": {
-        "title": "Data Science Manager, Finance and Strategy",
-        "seen": "2026-09-05T05:16:14.020977"
-      },
-      "95d973754c375ff9": {
-        "title": "Manager, Payments Performance (SEA and Greater China)",
-        "seen": "2026-09-05T05:16:15.473947"
-      },
-      "b5397a4e909673ae": {
-        "title": "Senior Customer Success Manager",
-        "seen": "2026-09-05T05:16:15.474559"
-      },
-      "55ccbf7807dab68e": {
-        "title": "Finance & Strategy Analyst",
-        "seen": "2026-09-05T09:13:32.129926"
-      },
-      "fe87ace2ae0bce24": {
-        "title": "Finance & Strategy Partner, Central Engineering",
-        "seen": "2026-09-05T09:13:32.130013"
-      },
-      "cba137f7e4c90ea3": {
-        "title": "Operations Associate - Bridge (CDMX)",
-        "seen": "2026-09-05T09:13:33.504661"
-      },
       "4405d120f7734191": {
         "title": "Contracting Operations Specialist",
         "seen": "2026-09-05T12:55:55.299575"
@@ -99487,6 +99559,26 @@
       "57a86aef67a720ea": {
         "title": "Product Lead, Authorization Boost",
         "seen": "2026-12-05T01:13:07.002614"
+      },
+      "32ed72b3904c264f": {
+        "title": "Account Executive, Enterprise Platforms (Grower)",
+        "seen": "2026-12-05T09:32:55.850097"
+      },
+      "9e72d5cbf185a864": {
+        "title": "Manager, Competitive Programs",
+        "seen": "2026-12-05T09:32:55.850598"
+      },
+      "6cf0a121f8ce953f": {
+        "title": "Manager, Technical Account Management",
+        "seen": "2026-12-05T09:32:55.850676"
+      },
+      "b643b047300a5d85": {
+        "title": "Partner Development Manager, Alliances and Channels",
+        "seen": "2026-12-05T09:32:55.850776"
+      },
+      "ee45b925d046690b": {
+        "title": "Product Support Specialist",
+        "seen": "2026-12-05T09:32:55.850925"
       }
     }
   },
@@ -99766,18 +99858,6 @@
   "c7ec014dc4b7": {
     "name": "SAP",
     "jobs": {
-      "b449349c623cd555": {
-        "title": "Cloud and Operation Database Management Senior Expert",
-        "seen": "2026-09-05T05:16:33.936264"
-      },
-      "4d88864af03b6c7b": {
-        "title": "SAP iXp Intern -University Alliances North America",
-        "seen": "2026-09-05T05:16:35.447314"
-      },
-      "1a8d93d1c0d64a6e": {
-        "title": "SAP iXp Intern - Premium Engagements",
-        "seen": "2026-09-05T05:16:36.913704"
-      },
       "6e7ad32df7f2d8dd": {
         "title": "Engineering Manager - SAP Concur Platform",
         "seen": "2026-09-06T02:59:21.466489"
@@ -103328,10 +103408,6 @@
   "7c6062845910": {
     "name": "Replit",
     "jobs": {
-      "ceebf0dbb8e80244": {
-        "title": "Mid-Market Account Manager",
-        "seen": "2026-09-05T05:16:50.906877"
-      },
       "9e27c895afc0127d": {
         "title": "Product Engineer, Product Platform",
         "seen": "2026-09-07T20:06:32.412528"
@@ -103631,6 +103707,10 @@
       "05f2fe506c65682f": {
         "title": "Senior Field & Event Marketing Manager",
         "seen": "2026-12-05T01:13:25.851372"
+      },
+      "0d017a89eb7d2c2f": {
+        "title": "Cohort 0",
+        "seen": "2026-12-05T09:33:14.603300"
       }
     }
   },
@@ -106535,6 +106615,14 @@
       "161c478abda2ff76": {
         "title": "Software Engineer – Model Development and Management, AI Platform",
         "seen": "2026-12-05T01:13:47.792825"
+      },
+      "25f7c2f9b9c196b7": {
+        "title": "Administrative Assistant, Documentary & Animation Awards",
+        "seen": "2026-12-05T09:33:36.267771"
+      },
+      "61903ae18ae5f5f8": {
+        "title": "Program Manager, Ads Live Operations",
+        "seen": "2026-12-05T09:33:36.267828"
       }
     }
   },
