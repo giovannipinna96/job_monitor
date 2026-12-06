@@ -4159,14 +4159,6 @@
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "058c41765a35c861": {
-        "title": "Powered Land Developer, Development & Power Projects",
-        "seen": "2026-09-06T17:38:58.565900"
-      },
-      "9eff66633132442e": {
-        "title": "Site Selection Lead",
-        "seen": "2026-09-06T17:38:58.566143"
-      },
       "7ec2cbca01761cc8": {
         "title": "Applied AI Engineer, Codex | Tokyo",
         "seen": "2026-09-07T05:02:00.565840"
@@ -15131,6 +15123,18 @@
       "7c9220b36f215418": {
         "title": "Staff Developer Advocate",
         "seen": "2026-12-05T09:32:21.479689"
+      },
+      "08b30dfdb29e1679": {
+        "title": "Sr. Solutions Engineer",
+        "seen": "2026-12-06T17:39:36.241764"
+      },
+      "ffd6c0ec1015628a": {
+        "title": "Staff Forward Deployed Engineer",
+        "seen": "2026-12-06T17:39:37.754993"
+      },
+      "e349746cc3daf4c2": {
+        "title": "Staff Software Engineer - Search Platform",
+        "seen": "2026-12-06T17:39:39.183809"
       }
     }
   },
@@ -61227,18 +61231,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "fdccd92dcd34b9b3": {
-        "title": "TL - AMZL, Lastmile Operations",
-        "seen": "2026-09-06T11:58:14.887438"
-      },
-      "1471939fa01d4248": {
-        "title": "Data Center Facilities Manager",
-        "seen": "2026-09-06T17:39:21.945645"
-      },
-      "a943cc6decb3a9f5": {
-        "title": "Data Center Technician",
-        "seen": "2026-09-06T17:39:23.535209"
-      },
       "74157674a1bfb873": {
         "title": "Integration and Test Tech II (2nd shift), Amazon Leo",
         "seen": "2026-09-06T22:05:26.045290"
@@ -94158,16 +94150,24 @@
       "5a0e7c3dd0516f4a": {
         "title": "Sr. Mgr, Solution Architecture, Cross-Industry Greenfield, AGS Tech",
         "seen": "2026-12-06T08:32:21.439478"
+      },
+      "92fe52f52a474bbb": {
+        "title": "Infra Delivery Install Technician",
+        "seen": "2026-12-06T17:40:01.920048"
+      },
+      "36591ed3e5c23ed8": {
+        "title": "Software Development Manager - E",
+        "seen": "2026-12-06T17:40:01.920124"
+      },
+      "e8d7cbfcca57ad25": {
+        "title": "Executive Assistant, IES CFX and Prime",
+        "seen": "2026-12-06T17:40:03.282696"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "1e007daee6620ff6": {
-        "title": "Forward Deployed Security Engineer",
-        "seen": "2026-09-06T17:39:31.094585"
-      },
       "ecc6361f495c978d": {
         "title": "Sales Manager (Greater China)",
         "seen": "2026-09-07T05:02:42.811126"
@@ -103697,10 +103697,6 @@
   "166a794212aa": {
     "name": "Prior Labs",
     "jobs": {
-      "6d5b2acaae5ede69": {
-        "title": "Technical Product Manager, Integrations",
-        "seen": "2026-09-06T11:58:52.494008"
-      },
       "6cbeb7c578777c84": {
         "title": "Finance Lead (FP&A)",
         "seen": "2026-09-12T01:25:14.504892"
@@ -105065,6 +105061,10 @@
       "c37d0a9177ce1d06": {
         "title": "Account Manager - Dubrovnik",
         "seen": "2026-12-04T18:17:04.961288"
+      },
+      "e81ea1ed767328ac": {
+        "title": "Group Product Manager - Enterprise Data Products",
+        "seen": "2026-12-06T17:40:39.161366"
       }
     }
   },
