@@ -6,14 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "fc59afede8fa409c": {
-        "title": "Engineering Manager, Enterprise",
-        "seen": "2026-09-12T11:04:35.502776"
-      },
-      "361388d1eab6c9c9": {
-        "title": "Senior Recruiting Coordinator [fixed-term contract]",
-        "seen": "2026-09-12T17:21:07.141152"
-      },
       "2e4bd789fabdbf0d": {
         "title": "Enforcement Operations Lead, Cloud Partners",
         "seen": "2026-09-13T03:12:16.761503"
@@ -4389,24 +4381,24 @@
       "bc5b98c76ddeda97": {
         "title": "Vendor Operations Specialist",
         "seen": "2026-12-12T08:35:30.279642"
+      },
+      "960bb7c1b58b986c": {
+        "title": "Channel Partner Manager, Public Sector",
+        "seen": "2026-12-13T00:52:46.863198"
+      },
+      "693473b25804d4fe": {
+        "title": "International Policy Lead, Technical Government Partnerships",
+        "seen": "2026-12-13T00:52:46.863453"
+      },
+      "11872d8e7b25507e": {
+        "title": "Technical Program Manager, API Platform",
+        "seen": "2026-12-13T00:52:48.282688"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "2b02796f8c4c42bd": {
-        "title": "Head of Analyst Relations",
-        "seen": "2026-09-12T17:21:09.599509"
-      },
-      "b747d506c1b383c4": {
-        "title": "Mechanical Commissioning Lead",
-        "seen": "2026-09-12T17:21:09.599700"
-      },
-      "b7749056ab1e454b": {
-        "title": "Softare Engineer, Consumer Health (Health AI)",
-        "seen": "2026-09-12T17:21:09.600195"
-      },
       "74be5ca48ba3efac": {
         "title": "Community Engagement Lead, Ohio",
         "seen": "2026-09-13T22:07:05.190468"
@@ -10266,28 +10258,40 @@
       "694b184e897e5fa4": {
         "title": "Workplace Business Partner",
         "seen": "2026-12-12T08:35:42.572425"
+      },
+      "da8c23019fd34a66": {
+        "title": "Forward Deployed Engineer (FDE) - NYC",
+        "seen": "2026-12-13T00:52:50.772639"
+      },
+      "1262a1f0a306fa49": {
+        "title": "Forward Deployed Engineer (FDE) - Seattle",
+        "seen": "2026-12-13T00:52:52.147162"
+      },
+      "8a069f43e37fe7a1": {
+        "title": "Forward Deployed Engineer (FDE) - SF",
+        "seen": "2026-12-13T00:52:53.546868"
+      },
+      "7832151ec5575d42": {
+        "title": "Lead, Ads Prospecting & Customer Intelligence",
+        "seen": "2026-12-13T00:52:54.913274"
+      },
+      "76a2c0469fe388c4": {
+        "title": "Research Engineer, AI for Chip Design",
+        "seen": "2026-12-13T00:52:54.913698"
+      },
+      "9513160ff97730e5": {
+        "title": "Scaled Programs Lead, SMB Ads",
+        "seen": "2026-12-13T00:52:56.303036"
+      },
+      "a4ef81968a1eade9": {
+        "title": "Software Engineer, Private Computing",
+        "seen": "2026-12-13T00:52:56.303405"
       }
     }
   },
   "53f544e61688": {
     "name": "Databricks",
     "jobs": {
-      "010f2dbe81d7abe3": {
-        "title": "Specialist Solutions Architect (Security)",
-        "seen": "2026-09-12T11:04:41.701972"
-      },
-      "cc997c10f1c14e2e": {
-        "title": "Forward Deployed Engineer",
-        "seen": "2026-09-12T19:33:08.854262"
-      },
-      "428f88e7bed68c61": {
-        "title": "Scale Solution Engineer",
-        "seen": "2026-09-12T23:46:41.597772"
-      },
-      "425a5bc84cb115e7": {
-        "title": "Sr. Solutions Architect",
-        "seen": "2026-09-12T23:46:43.188740"
-      },
       "9fb9816f2fa2518a": {
         "title": "Sr Full Stack Developer (AI Agents)",
         "seen": "2026-09-13T08:28:42.007653"
@@ -15547,6 +15551,14 @@
       "6533893034ac2451": {
         "title": "Staff Technical Solution Engineering",
         "seen": "2026-12-12T08:35:53.042425"
+      },
+      "5c4d02def4f15c22": {
+        "title": "Delivery Solutions Architect - High-Tech & Manufacturing",
+        "seen": "2026-12-13T00:52:59.921948"
+      },
+      "2c65c38a8c805a8c": {
+        "title": "Manager, Delivery Solutions Architects - Toronto, ON",
+        "seen": "2026-12-13T00:52:59.922154"
       }
     }
   },
@@ -15557,34 +15569,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "86ae157e70cf380d": {
-        "title": "Associate - Compliance and Ops Risk Test Sr Specialist",
-        "seen": "2026-09-12T11:04:50.017321"
-      },
-      "64fbf19e449005c3": {
-        "title": "Assistant General Counsel - Macro Markets - Vice President",
-        "seen": "2026-09-12T14:17:37.858696"
-      },
-      "4d9817578a16a55d": {
-        "title": "Assistant General Counsel - Wealth Management - Vice President",
-        "seen": "2026-09-12T14:17:37.858819"
-      },
-      "71082fd91e275b9d": {
-        "title": "Senior Associate, Marketing Strategy (Offers & Shopping)",
-        "seen": "2026-09-12T19:33:18.514924"
-      },
-      "96aea27ecf05f53d": {
-        "title": "Lead Architect: AI enablement",
-        "seen": "2026-09-12T19:33:18.515008"
-      },
-      "62c3e60a89108a86": {
-        "title": "Senior Lead Site Reliability Engineer",
-        "seen": "2026-09-12T19:33:19.859722"
-      },
-      "ccecf510498b0ee0": {
-        "title": "Senior Home Lending Advisor - Sacramento CA",
-        "seen": "2026-09-12T19:33:21.191658"
-      },
       "a49e00fa8d4bf885": {
         "title": "Senior Lead Security Engineer - Google Cloud.",
         "seen": "2026-09-13T17:01:20.129639"
@@ -59584,6 +59568,10 @@
       "cc939449de8f38e3": {
         "title": "2027 Commercial & Investment Bank - Global Investment Banking Analyst Program - Off-Cycle Internship - Stockholm",
         "seen": "2026-12-12T08:36:15.047877"
+      },
+      "fa5f73fffb6b2d0b": {
+        "title": "Securities Services Operations Resiliency Manager - Vice President/Executive Director",
+        "seen": "2026-12-13T00:53:07.965373"
       }
     }
   },
@@ -60199,22 +60187,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "4838dd0c24c9bbe1": {
-        "title": "Product Manager-Tech III, Finance Automation",
-        "seen": "2026-09-12T17:21:35.270207"
-      },
-      "8f812d9d2b5f9863": {
-        "title": "WW Head of Research Ops & Innovation, Amazon MGM Studios",
-        "seen": "2026-09-12T17:21:35.270378"
-      },
-      "7a13f8ddccb62f28": {
-        "title": "WHS Specialist",
-        "seen": "2026-09-12T17:21:36.761336"
-      },
-      "dac6ba035bebb98d": {
-        "title": "Sr. Field Sales Operations Lead, US Specialist Org, NAMER Field Operations, NAMER Sales Operations",
-        "seen": "2026-09-12T21:56:47.151628"
-      },
       "2a2d2749cb0eac6a": {
         "title": "Applied Scientist II, HST Health Evaluation, AHS Storefront",
         "seen": "2026-09-13T17:01:37.937623"
@@ -92758,16 +92730,36 @@
       "77cd82ed41164237": {
         "title": "Business Intelligence Engineer, Amazon Games",
         "seen": "2026-12-12T08:37:02.673810"
+      },
+      "623ec46e9e81955f": {
+        "title": "Praktikum im Bereich Logistik - Salzgitter - Start 2027",
+        "seen": "2026-12-13T00:53:21.387865"
+      },
+      "6d77646aac353f9f": {
+        "title": "Praktikum im Bereich Logistik - Paderborn - Start 2027",
+        "seen": "2026-12-13T00:53:21.387914"
+      },
+      "52dc7b96f95d654c": {
+        "title": "Customs Brokerage Specialist, ACT Destination Operations",
+        "seen": "2026-12-13T00:53:21.388053"
+      },
+      "bb4263924cb5060d": {
+        "title": "Senior Robot Deployment Engineer, Deployment Service & Support",
+        "seen": "2026-12-13T00:53:21.388116"
+      },
+      "ebbe6eca69578a67": {
+        "title": "Brand Manager, Live Events & Sports Marketing,  Prime Video International",
+        "seen": "2026-12-13T00:53:22.755364"
+      },
+      "7b96886d9ccf96b8": {
+        "title": "Senior Manufacturing Engineer, Casting Process Lead",
+        "seen": "2026-12-13T00:53:24.134040"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "62ce7d72839b2293": {
-        "title": "Incident Response Manager - Security",
-        "seen": "2026-09-12T17:21:42.895440"
-      },
       "154078d67afbad23": {
         "title": "Enterprise Account Executive, Revenue Suite (Grower)",
         "seen": "2026-09-14T05:17:29.189153"
@@ -98107,6 +98099,14 @@
       "88806951db7fa7e2": {
         "title": "Staff Software Engineer, Terminal Developer Productivity",
         "seen": "2026-12-12T08:37:11.591321"
+      },
+      "e65196c03b14db25": {
+        "title": "Head of Private Equity and Advisory Partnerships",
+        "seen": "2026-12-13T00:53:31.701578"
+      },
+      "6049b406b68567ce": {
+        "title": "Link Social Lead",
+        "seen": "2026-12-13T00:53:31.701668"
       }
     }
   },
@@ -101230,6 +101230,118 @@
       "48df29fe000bc59b": {
         "title": "Director, Institutional Compliance",
         "seen": "2026-12-05T18:38:33.687791"
+      },
+      "f3f0a7798e68d0fb": {
+        "title": "Senior Full Stack Engineer - Aladdin Engineering, VP",
+        "seen": "2026-12-13T00:53:47.178561"
+      },
+      "3179fbcdb60b11b9": {
+        "title": "Senior Backend Engineer - Aladdin Engineering, VP",
+        "seen": "2026-12-13T00:53:48.557652"
+      },
+      "27ac0797c1d762db": {
+        "title": "Senior Full Stack Engineering Team Lead - Aladdin Engineering, VP",
+        "seen": "2026-12-13T00:53:49.952736"
+      },
+      "e423a7d43e313eba": {
+        "title": "Vice President, Full Stack Engineer",
+        "seen": "2026-12-13T00:53:51.323850"
+      },
+      "684c825908b52b82": {
+        "title": "Vice President, Backend Engineer",
+        "seen": "2026-12-13T00:53:52.683297"
+      },
+      "15e6537025a505c6": {
+        "title": "AI/ML Engineer, Aladdin Data, Vice President",
+        "seen": "2026-12-13T00:53:54.110557"
+      },
+      "f5b50903fc10311d": {
+        "title": "Technical Solutions Architect - Aladdin Studio, Vice President",
+        "seen": "2026-12-13T00:53:55.486109"
+      },
+      "c1bd3e074dbe5375": {
+        "title": "Senior Technical Product Manager - Portfolio Management,  Vice President",
+        "seen": "2026-12-13T00:53:55.486336"
+      },
+      "13bdd2a574b1ffe2": {
+        "title": "Director - Head of EMEA Value Delivery, Aladdin Sales & Relationship Management",
+        "seen": "2026-12-13T00:53:55.486379"
+      },
+      "b43567d77d46040a": {
+        "title": "Associate - Capital Deployment and Liquidity Management",
+        "seen": "2026-12-13T00:53:55.486411"
+      },
+      "505043f8964d5357": {
+        "title": "Administrative Business Partner, Portfolio Management Group (PMG)",
+        "seen": "2026-12-13T00:53:55.486468"
+      },
+      "ed98daac3a53f026": {
+        "title": "Associate, Multi-Asset Portfolio Manager",
+        "seen": "2026-12-13T00:53:55.486493"
+      },
+      "6b5d6db64c7e286b": {
+        "title": "Associate, BlackRock Manager Research – Public Equity Investment Due Diligence, Multi-Asset Strategies & Solutions (MASS)",
+        "seen": "2026-12-13T00:53:55.486529"
+      },
+      "516a6f2d02be0679": {
+        "title": "VP, Trading Product Manager",
+        "seen": "2026-12-13T00:53:56.868907"
+      },
+      "c1466366c86401de": {
+        "title": "Associate, Technology Enablement Strategist",
+        "seen": "2026-12-13T00:53:56.869134"
+      },
+      "e2aa6e0daf5ce96e": {
+        "title": "Admin Business Partner, Copenhagen",
+        "seen": "2026-12-13T00:53:56.869169"
+      },
+      "489fe3d48f304cbc": {
+        "title": "Vice President, Data Product Owner",
+        "seen": "2026-12-13T00:53:56.869196"
+      },
+      "f03bb284e3fcc741": {
+        "title": "Associate - Analytics Engineer, Workplace Data & Insights",
+        "seen": "2026-12-13T00:53:58.257790"
+      },
+      "e9980df34b1a552d": {
+        "title": "Associate, Active Investment Stewardship - Engagement & Voting",
+        "seen": "2026-12-13T00:53:59.630340"
+      },
+      "8dc4aa7eba6898f1": {
+        "title": "Vice President, Private Credit Middle Office, PFS - New York",
+        "seen": "2026-12-13T00:53:59.630570"
+      },
+      "4b5693a7eba239d4": {
+        "title": "Private Markets Operations, Vice President/Associate – GCAS - Princeton",
+        "seen": "2026-12-13T00:53:59.630607"
+      },
+      "b566cf50e1c390cf": {
+        "title": "Vice President, Technology Risk & Controls",
+        "seen": "2026-12-13T00:53:59.630633"
+      },
+      "39a697bbc7396522": {
+        "title": "Associate - Fund Accounting",
+        "seen": "2026-12-13T00:53:59.630669"
+      },
+      "bdec79e3cd52d5fc": {
+        "title": "Vice President/Associate, Portfolio Management - Index",
+        "seen": "2026-12-13T00:53:59.630695"
+      },
+      "1c8dcfdce5808bc9": {
+        "title": "Associate / Vice President, ETF Platform & Product Development",
+        "seen": "2026-12-13T00:53:59.630720"
+      },
+      "34038bfb7c552d78": {
+        "title": "Vice President, Investment Accounting",
+        "seen": "2026-12-13T00:53:59.630744"
+      },
+      "04ce2528931784a0": {
+        "title": "Senior Data Engineer, Data Management – Aladdin",
+        "seen": "2026-12-13T00:53:59.630777"
+      },
+      "3d88837513baeac2": {
+        "title": "Analyst, Data Management",
+        "seen": "2026-12-13T00:54:01.024170"
       }
     }
   },
@@ -102863,14 +102975,6 @@
   "003aec820ad1": {
     "name": "LangChain",
     "jobs": {
-      "07a0015494e71b75": {
-        "title": "Senior Backend Software Engineer, AI Observability & Evals Platform (LangSmith)",
-        "seen": "2026-09-12T11:06:02.786156"
-      },
-      "e30d1a09a59f0c0f": {
-        "title": "Senior Fullstack Engineer,  AI Observability & Evals Platform",
-        "seen": "2026-09-12T11:06:04.358814"
-      },
       "76d0baf9ec4f99b1": {
         "title": "Agent Reliability Engineer, GTM Engineering",
         "seen": "2026-09-14T05:18:18.614923"
@@ -103526,20 +103630,20 @@
       "9e0efde5f052a427": {
         "title": "Regional Director, Enterprise Sales (Southeast)",
         "seen": "2026-12-11T01:08:26.780553"
+      },
+      "8b254e38e1cc1096": {
+        "title": "Enterprise Account Executive (Florida)",
+        "seen": "2026-12-13T00:54:25.759482"
+      },
+      "229f89c816c76d1f": {
+        "title": "Regional Demand Generation Marketer",
+        "seen": "2026-12-13T00:54:25.759556"
       }
     }
   },
   "9980a5cc8665": {
     "name": "Netflix",
     "jobs": {
-      "61cddf3d3905942c": {
-        "title": "Retail Senior Manager, Consumer Products - EMEA",
-        "seen": "2026-09-12T21:57:46.268029"
-      },
-      "3912deb4d0882923": {
-        "title": "Sales Partner",
-        "seen": "2026-09-12T21:57:47.747388"
-      },
       "c8f1c0bcb7f07133": {
         "title": "Product Operations Lead, Ads Platform",
         "seen": "2026-09-13T19:39:59.155119"
