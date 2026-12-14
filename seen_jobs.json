@@ -4393,16 +4393,16 @@
       "fc59afede8fa409c": {
         "title": "Engineering Manager, Enterprise",
         "seen": "2026-12-13T14:08:06.616039"
+      },
+      "03209ec63f7694d0": {
+        "title": "Manager, Account Executive",
+        "seen": "2026-12-14T05:12:50.974881"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "74be5ca48ba3efac": {
-        "title": "Community Engagement Lead, Ohio",
-        "seen": "2026-09-13T22:07:05.190468"
-      },
       "ca40803f34f21563": {
         "title": "Strategy & Operations Lead — Korea",
         "seen": "2026-09-14T05:16:51.629505"
@@ -10294,6 +10294,14 @@
       "b747d506c1b383c4": {
         "title": "Mechanical Commissioning Lead",
         "seen": "2026-12-13T14:08:12.940143"
+      },
+      "3b05540b83d01605": {
+        "title": "Applied AI Architect, Cyber | Korea",
+        "seen": "2026-12-14T05:12:53.845484"
+      },
+      "f939455331c525dd": {
+        "title": "Manager, Cyber - Applied AI Architect",
+        "seen": "2026-12-14T05:12:55.346794"
       }
     }
   },
@@ -15567,6 +15575,26 @@
       "010f2dbe81d7abe3": {
         "title": "Specialist Solutions Architect (Security)",
         "seen": "2026-12-13T14:08:15.071496"
+      },
+      "007c3e15eea773ec": {
+        "title": "Director, Enterprise (VIC)",
+        "seen": "2026-12-14T05:12:58.787467"
+      },
+      "f94855a764e37360": {
+        "title": "Director, Field Engineering – CustomerLake (AMER)",
+        "seen": "2026-12-14T05:12:58.787552"
+      },
+      "de83b71284c613f2": {
+        "title": "Solutions Architect",
+        "seen": "2026-12-14T05:13:00.123211"
+      },
+      "120591f258f64262": {
+        "title": "Sr. Director of Corporate Communications",
+        "seen": "2026-12-14T05:13:00.123591"
+      },
+      "425a5bc84cb115e7": {
+        "title": "Sr. Solutions Architect",
+        "seen": "2026-12-14T05:13:00.123812"
       }
     }
   },
@@ -15577,34 +15605,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "a49e00fa8d4bf885": {
-        "title": "Senior Lead Security Engineer - Google Cloud.",
-        "seen": "2026-09-13T17:01:20.129639"
-      },
-      "2719cbea7197de17": {
-        "title": "2027 Markets Quantitative Trading & Research Associate Program – Off-Cycle Internship - Singapore",
-        "seen": "2026-09-13T17:01:21.529799"
-      },
-      "db58e166a100966e": {
-        "title": "2027 Markets Quantitative Trading & Research Analyst Program – Off-Cycle Internship - Singapore",
-        "seen": "2026-09-13T17:01:22.881502"
-      },
-      "717a0be56dcf07b8": {
-        "title": "GIB - Executive Director Business Services M&A",
-        "seen": "2026-09-13T17:01:24.284831"
-      },
-      "e6f5f1bd9777fd7d": {
-        "title": "GIB - Vice President Business Services M&A",
-        "seen": "2026-09-13T17:01:24.285431"
-      },
-      "3ef938a85e2776aa": {
-        "title": "Vice President Lead Java Software Engineer",
-        "seen": "2026-09-13T22:07:15.442673"
-      },
-      "543b58fcbe2e40b1": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - North Inland Empire, CA (including the High Desert)",
-        "seen": "2026-09-14T00:20:43.600049"
-      },
       "bedf72683a4567a6": {
         "title": "2027 Marketing Leadership Development Program - Full-Time Analyst Opportunity",
         "seen": "2026-09-14T05:17:01.994244"
@@ -59580,6 +59580,42 @@
       "fa5f73fffb6b2d0b": {
         "title": "Securities Services Operations Resiliency Manager - Vice President/Executive Director",
         "seen": "2026-12-13T00:53:07.965373"
+      },
+      "d5d5647b47fdd8e3": {
+        "title": "Data Scientist - Applied AI/ML",
+        "seen": "2026-12-14T05:13:08.294862"
+      },
+      "4b1f9818d73c9c99": {
+        "title": "Software Engineer III Java spring boot , AWS Dev Ops",
+        "seen": "2026-12-14T05:13:09.620007"
+      },
+      "cdc5d1eadb07e463": {
+        "title": "Tech Risk and Controls Associate",
+        "seen": "2026-12-14T05:13:10.965843"
+      },
+      "f80050873ca6210b": {
+        "title": "Security Operations Vice President- Regional Lead",
+        "seen": "2026-12-14T05:13:10.966089"
+      },
+      "398268d0170b3a85": {
+        "title": "Software Engineer III Java, Spring, AWS  Microservices",
+        "seen": "2026-12-14T05:13:10.966144"
+      },
+      "6b7fda218dc4c601": {
+        "title": "Business Management - Analyst",
+        "seen": "2026-12-14T05:13:12.349485"
+      },
+      "8212355e13e583d2": {
+        "title": "AMC-Institutional Sales 机构销售经理/Associate",
+        "seen": "2026-12-14T05:13:12.349715"
+      },
+      "b99676a5aa4aab0e": {
+        "title": "Security Operations Associate",
+        "seen": "2026-12-14T05:13:12.349805"
+      },
+      "8548397e0d6a9e5e": {
+        "title": "Software Engineer III - AIML",
+        "seen": "2026-12-14T05:13:12.349854"
       }
     }
   },
@@ -60195,30 +60231,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "2a2d2749cb0eac6a": {
-        "title": "Applied Scientist II, HST Health Evaluation, AHS Storefront",
-        "seen": "2026-09-13T17:01:37.937623"
-      },
-      "21f7162f3732c20a": {
-        "title": "Operations Supervisor",
-        "seen": "2026-09-13T19:39:03.031707"
-      },
-      "b38b91c8fcaa8ddb": {
-        "title": "ProServe Cloud Architect, AWS Professional Services",
-        "seen": "2026-09-14T00:20:56.957513"
-      },
-      "d57aa1511820da74": {
-        "title": "Data Center Facility Manager, Data Center Community",
-        "seen": "2026-09-14T00:20:56.957851"
-      },
-      "4d4896cf23ad8a30": {
-        "title": "Data Center Operations Manager, DCC Communities",
-        "seen": "2026-09-14T00:20:58.619810"
-      },
-      "62e45653c92d7663": {
-        "title": "Data Center Operations Manager, DCO",
-        "seen": "2026-09-14T00:21:00.143821"
-      },
       "31751e85ee8ff4a5": {
         "title": "Technical Operations Engineer, Data Center Engineering Operations",
         "seen": "2026-09-14T05:17:17.805706"
@@ -92770,6 +92782,58 @@
       "aa39bb9a572b5413": {
         "title": "Corporate Counsel, Global Trade",
         "seen": "2026-12-13T14:08:38.624494"
+      },
+      "f49e1e479c578449": {
+        "title": "Staff Pharmacist, Amazon Pharmacy",
+        "seen": "2026-12-14T05:13:26.446551"
+      },
+      "a4e34b3ab33c9f99": {
+        "title": "Overnight Staff Pharmacist, Amazon Pharmacy",
+        "seen": "2026-12-14T05:13:26.446618"
+      },
+      "a7430e52d810c763": {
+        "title": "Rack Life Cycle Network Tech, Rack Life Cycle",
+        "seen": "2026-12-14T05:13:26.446667"
+      },
+      "4618a74902faf549": {
+        "title": "Datacenter IT Technician Trainee (12 months), Data Centre Operations, Melbourne",
+        "seen": "2026-12-14T05:13:26.446711"
+      },
+      "72270f7ab676a267": {
+        "title": "Logistics Associate Trainee, MEL Logistics (12-months)",
+        "seen": "2026-12-14T05:13:27.792176"
+      },
+      "c116d14879e150e9": {
+        "title": "Data Center Engineering Operations Area Manager, DCEO",
+        "seen": "2026-12-14T05:13:29.123525"
+      },
+      "e9cec1a71288823f": {
+        "title": "Non-Inventory Receiver",
+        "seen": "2026-12-14T05:13:30.484411"
+      },
+      "c2faa5f577c0758c": {
+        "title": "Process Assistant",
+        "seen": "2026-12-14T05:13:30.484628"
+      },
+      "ad9d87a85b566649": {
+        "title": "Data Center Security Intern, Data Center Security",
+        "seen": "2026-12-14T05:13:30.484705"
+      },
+      "c11aff331b8fedc1": {
+        "title": "Sr Software Engineer, Amazon Now",
+        "seen": "2026-12-14T05:13:31.829848"
+      },
+      "e1e2d554e52d8a99": {
+        "title": "Data Center HRP, AWS Builder Experience Team, BeXT",
+        "seen": "2026-12-14T05:13:33.159181"
+      },
+      "ac43621c7dcc01cc": {
+        "title": "Data Center Engineering Operations, MEL DCEO",
+        "seen": "2026-12-14T05:13:34.506849"
+      },
+      "133faba0d7d6baaa": {
+        "title": "Program Manager, Data Center Operations",
+        "seen": "2026-12-14T05:13:35.833351"
       }
     }
   },
@@ -98123,6 +98187,14 @@
       "6049b406b68567ce": {
         "title": "Link Social Lead",
         "seen": "2026-12-13T00:53:31.701668"
+      },
+      "8693ffb101c974c1": {
+        "title": "Account Executive Product (Billing) - China Market",
+        "seen": "2026-12-14T05:13:43.267325"
+      },
+      "d910de6c2f8d7d0e": {
+        "title": "Growth Marketing Manager, China",
+        "seen": "2026-12-14T05:13:43.267770"
       }
     }
   },
@@ -103660,10 +103732,6 @@
   "9980a5cc8665": {
     "name": "Netflix",
     "jobs": {
-      "c8f1c0bcb7f07133": {
-        "title": "Product Operations Lead, Ads Platform",
-        "seen": "2026-09-13T19:39:59.155119"
-      },
       "f69b52efa9df4b5a": {
         "title": "Software Engineer 4 - TV & Web Player Platform",
         "seen": "2026-09-14T20:47:24.722136"
