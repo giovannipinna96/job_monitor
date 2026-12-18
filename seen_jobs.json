@@ -6,18 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "b68cda13d9dba6f8": {
-        "title": "Applied AI Architect, Partnerships",
-        "seen": "2026-09-18T05:33:01.974469"
-      },
-      "fced9240a4123af6": {
-        "title": "Contracts Manager, EMEA",
-        "seen": "2026-09-18T05:33:03.581075"
-      },
-      "ddadbd9c0ba2d66e": {
-        "title": "Supplier Security & Assurance, Security GRC",
-        "seen": "2026-09-18T05:33:03.582050"
-      },
       "d2133a53ffda9173": {
         "title": "Enterprise Account Executive, Banking",
         "seen": "2026-09-18T14:46:54.275004"
@@ -4501,24 +4489,32 @@
       "c5792816b218ab67": {
         "title": "Strategic Growth Account Executive",
         "seen": "2026-12-18T01:56:28.991861"
+      },
+      "8c2f1fc6f53bd14d": {
+        "title": "Engineering Manager, Labs",
+        "seen": "2026-12-18T07:48:50.078455"
+      },
+      "b7454d05b519de11": {
+        "title": "Head of APAC Recruiting",
+        "seen": "2026-12-18T07:48:51.642868"
+      },
+      "5ce1fc72382f7416": {
+        "title": "Recruiter, G&A",
+        "seen": "2026-12-18T07:48:51.643333"
+      },
+      "63ecb547d68934e8": {
+        "title": "SOX, Order-to-Cash",
+        "seen": "2026-12-18T07:48:51.643588"
+      },
+      "78879ca049fd6279": {
+        "title": "Technical Program Manager, Public Sector",
+        "seen": "2026-12-18T07:48:51.643889"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "d120d018dfcec7ff": {
-        "title": "Account Director, Mid-Market",
-        "seen": "2026-09-18T05:33:05.961349"
-      },
-      "96a00ec3646f8dc4": {
-        "title": "Dedicated Support Engineering Lead",
-        "seen": "2026-09-18T05:33:05.961704"
-      },
-      "1298f739e0888d44": {
-        "title": "Deputy General Counsel, Commercial (Marketing)",
-        "seen": "2026-09-18T05:33:07.310418"
-      },
       "0a528aad06d789f7": {
         "title": "Account Director, Large Enterprise",
         "seen": "2026-09-18T14:46:58.526196"
@@ -10538,24 +10534,20 @@
       "ef220ce86538acab": {
         "title": "Sales Manager, Enterprise l Korea",
         "seen": "2026-12-18T01:56:38.051686"
+      },
+      "5a0881f0496ef2a8": {
+        "title": "Business Recruiter",
+        "seen": "2026-12-18T07:48:54.205990"
+      },
+      "7ff4c8b79d2da575": {
+        "title": "Workday Integrations Engineer",
+        "seen": "2026-12-18T07:48:54.206818"
       }
     }
   },
   "53f544e61688": {
     "name": "Databricks",
     "jobs": {
-      "435595132cf41c21": {
-        "title": "Enterprise Account Executive - Federal",
-        "seen": "2026-09-18T05:33:09.478815"
-      },
-      "52cb9be02aa9d287": {
-        "title": "Senior Solutions Engineer",
-        "seen": "2026-09-18T05:33:09.479232"
-      },
-      "1ffe6ee667117fff": {
-        "title": "Sr. Engineering Manager - Notebook Dataplane",
-        "seen": "2026-09-18T05:33:10.808907"
-      },
       "6b1ec3773605876e": {
         "title": "AI Engineer – Forward Deployed Engineering, U.S. Public Sector (Federal Focus)",
         "seen": "2026-09-18T10:35:35.588592"
@@ -15835,6 +15827,14 @@
       "2fdee0b1b1b23059": {
         "title": "Staff Fullstack Engineer, Agentic Applications",
         "seen": "2026-12-18T01:56:40.117718"
+      },
+      "476eb82928442e0e": {
+        "title": "Manager, FDE (Forward Deployed Engineering)",
+        "seen": "2026-12-18T07:48:57.703962"
+      },
+      "e1b8cff3e840955f": {
+        "title": "Senior Manager, FDE (Forward Deployed Engineering)",
+        "seen": "2026-12-18T07:48:59.125587"
       }
     }
   },
@@ -15845,34 +15845,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "13a6f7868e7dbaaa": {
-        "title": "Quant Analytics Senior Associate (Audience Management Validation/Data Management)",
-        "seen": "2026-09-18T05:33:20.399679"
-      },
-      "41010390a9c0f528": {
-        "title": "Android Lead Software Engineer",
-        "seen": "2026-09-18T05:33:21.729359"
-      },
-      "3963c683d1026e2f": {
-        "title": "Middle Office – Direct Lending Loan Operations Vice President",
-        "seen": "2026-09-18T05:33:23.067955"
-      },
-      "862e5f889ff7ceda": {
-        "title": "Branch Manager - Sierra Mountain, Sacramento East and North Sacramento Markets - Sacramento, CA and Surrounding Areas",
-        "seen": "2026-09-18T05:33:23.068256"
-      },
-      "e761cac3f15f1c8e": {
-        "title": "Managing Director, Chief Financial Officer - Global Payments",
-        "seen": "2026-09-18T05:33:24.407756"
-      },
-      "5cd25b1b45525b67": {
-        "title": "Lead Software Engineer - Post Trade Technology",
-        "seen": "2026-09-18T05:33:24.408369"
-      },
-      "ef659a272571d6cb": {
-        "title": "Location Control Manager - Associate - Japan",
-        "seen": "2026-09-18T05:33:25.742601"
-      },
       "428b6c696c32903a": {
         "title": "Lead Software Engineer",
         "seen": "2026-09-18T10:35:45.915847"
@@ -59375,50 +59347,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "505cedd9763ea3a8": {
-        "title": "Mechanical Process Engineer, Product Engineering",
-        "seen": "2026-09-18T05:33:38.890461"
-      },
-      "4ac9fa55b23fbb00": {
-        "title": "シニアソリューションアーキテクト(Digital Service, Game, Entertainment)",
-        "seen": "2026-09-18T05:33:40.231582"
-      },
-      "55b9b58ecfd4c5b9": {
-        "title": "Senior Portfolio Growth Manager, Auto, AWS Worldwide Startups",
-        "seen": "2026-09-18T05:33:41.616125"
-      },
-      "81aadda146615856": {
-        "title": "AWS Account Manager, ISV, Developer AI",
-        "seen": "2026-09-18T05:33:41.616373"
-      },
-      "65c143f54f8bb9b9": {
-        "title": "Software Development Engineer, Forward Deployed Engineering",
-        "seen": "2026-09-18T05:33:42.933624"
-      },
-      "8e16015a90ef9f0c": {
-        "title": "Sr. Marketing Operations Manager, AWS Marketing Strategy, Operations, and Enablement",
-        "seen": "2026-09-18T05:33:44.256245"
-      },
-      "0dccd96deea817c1": {
-        "title": "AWS Senior Account Manager, Education Technology",
-        "seen": "2026-09-18T05:33:44.256511"
-      },
-      "1c95a38e9f1adbdd": {
-        "title": "Senior Technical Program Manager, Annapurna Labs Silicon Operations",
-        "seen": "2026-09-18T05:33:44.256669"
-      },
-      "6a89a0436263c545": {
-        "title": "Delivery Consultant - Data & Analytics, Professional Services",
-        "seen": "2026-09-18T05:33:44.256851"
-      },
-      "1199d54691d933ee": {
-        "title": "Sr. Financial Analyst, JP Payments",
-        "seen": "2026-09-18T05:33:45.860675"
-      },
-      "433a5e80ce472129": {
-        "title": "Head of Telco - Australia, Telco, Media, Entertainment, Gaming and Sport - Enterprise Business",
-        "seen": "2026-09-18T05:33:45.860905"
-      },
       "50e184b013f9d90d": {
         "title": "Chief Engineer, DCEO",
         "seen": "2026-09-18T10:36:19.542213"
@@ -91494,32 +91422,60 @@
       "e146fcf28cb37c1d": {
         "title": "Forward Deployed Engineer (FDE), AWS Forward Deployed Engineering, US Government",
         "seen": "2026-12-18T01:57:05.777194"
+      },
+      "0bb8152f28ab39b9": {
+        "title": "Product Design Engineer",
+        "seen": "2026-12-18T07:49:19.570590"
+      },
+      "298e7d355b4dcf54": {
+        "title": "Account Manager, Vendor Management, Retail Business Services (RBS)",
+        "seen": "2026-12-18T07:49:20.971357"
+      },
+      "f60e4908c7d7bc0d": {
+        "title": "Ecommerce Growth Manager, AU Global Store",
+        "seen": "2026-12-18T07:49:22.365938"
+      },
+      "8585f121b4e8556b": {
+        "title": "Sustainability Specialist, Sustainability Reporting and Engagement",
+        "seen": "2026-12-18T07:49:22.366202"
+      },
+      "5959e24322af50e9": {
+        "title": "Project Engineering Manager, AMZL Field Engineering",
+        "seen": "2026-12-18T07:49:23.782632"
+      },
+      "995c8310a03193f2": {
+        "title": "Technical Operations Engineer, Data Centre Engineering Operations",
+        "seen": "2026-12-18T07:49:25.188836"
+      },
+      "79d670418d94576c": {
+        "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
+        "seen": "2026-12-18T07:49:26.590618"
+      },
+      "3d0bfe2d6f2df25d": {
+        "title": "International Publicity Campaigns Manager (12-month Fixed Term Contract), International Publicity, Events and Creative Experiences",
+        "seen": "2026-12-18T07:49:27.987375"
+      },
+      "cc04c0bf1af189f5": {
+        "title": "Senior Product Manager, Merchant Fulfilled Network (MFN)",
+        "seen": "2026-12-18T07:49:29.388405"
+      },
+      "59ce6b339207cb15": {
+        "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+        "seen": "2026-12-18T07:49:29.388627"
+      },
+      "46ffbbf3ef9c3716": {
+        "title": "Construction Manager, Construction Team",
+        "seen": "2026-12-18T07:49:30.789830"
+      },
+      "55b817f715b54ea5": {
+        "title": "Principal Program manager, FBA capacity and Inventory planning",
+        "seen": "2026-12-18T07:49:30.790107"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "f04900f3205413ea": {
-        "title": "Financial Crimes Analyst, Crypto Investigations",
-        "seen": "2026-09-18T05:33:53.280278"
-      },
-      "51271aa7ee6c2e21": {
-        "title": "Pre-Sales Solutions Architect, Money Management",
-        "seen": "2026-09-18T05:33:53.280661"
-      },
-      "7683c34d9bb55e17": {
-        "title": "Pricing Strategist",
-        "seen": "2026-09-18T05:33:53.280739"
-      },
-      "ebd6e0d343c63182": {
-        "title": "Software Engineer, Billing Platform",
-        "seen": "2026-09-18T05:33:53.281112"
-      },
-      "4779a291e662086c": {
-        "title": "Software Engineer, Early Career — Immediate Start",
-        "seen": "2026-09-18T05:33:54.606458"
-      },
       "febeec7b293ce35d": {
         "title": "Creative Director, Copy & Campaigns",
         "seen": "2026-09-18T10:36:32.962846"
@@ -96767,6 +96723,18 @@
       "103d62d223882484": {
         "title": "Staff Security Engineer, Abuse Control",
         "seen": "2026-12-18T01:57:13.181372"
+      },
+      "9f6486585d5fa2d9": {
+        "title": "Operations Associate, Financial Crimes (AML Investigations)",
+        "seen": "2026-12-18T07:49:36.904786"
+      },
+      "d03fb2b9ecaa37a0": {
+        "title": "Scale Partner Marketing Lead",
+        "seen": "2026-12-18T07:49:38.302593"
+      },
+      "9fa78cede6fe3e9a": {
+        "title": "Software Engineer, Early Career — Immediate Start",
+        "seen": "2026-12-18T07:49:38.302873"
       }
     }
   },
@@ -96986,26 +96954,6 @@
   "c7ec014dc4b7": {
     "name": "SAP",
     "jobs": {
-      "bbe6a68c5ef1da81": {
-        "title": "Senior Developer - ECS Cross Delivery ServiceNow CoE",
-        "seen": "2026-09-18T05:34:12.296262"
-      },
-      "9269b0f66f3897d3": {
-        "title": "Senior AI Engineer - Applied AI & Data Validation",
-        "seen": "2026-09-18T05:34:12.296405"
-      },
-      "651d35bcde70f71b": {
-        "title": "AI Native Senior Developer Retail Applications (f/m/d) (AI & Mobile Products)",
-        "seen": "2026-09-18T05:34:13.630519"
-      },
-      "d1b5ef45c693ab78": {
-        "title": "SAP Student Training & Rotation Program(VT/STAR) Intern (Application Engineer) - 2028 Graduates",
-        "seen": "2026-09-18T05:34:14.991525"
-      },
-      "6a84a868f2199fc2": {
-        "title": "SAP Student Training & Rotation Program(VT/STAR) Intern (IT Services) - 2028 Graduates",
-        "seen": "2026-09-18T05:34:16.336162"
-      },
       "2baa1f5a9902a275": {
         "title": "Senior Product Specialist:Compliance & Quality for Regulated Industries-Digital Manufacturig (f/m/d)",
         "seen": "2026-09-18T10:36:51.954104"
@@ -97323,10 +97271,6 @@
   "78809db9be44": {
     "name": "BlackRock",
     "jobs": {
-      "2dcc42586bbd8968": {
-        "title": "Associate, Private Markets and Alternative Operations",
-        "seen": "2026-09-18T05:34:25.033392"
-      },
       "34776a632bb96501": {
         "title": "Product Oversight & Governance Vice President",
         "seen": "2026-09-18T10:37:00.060786"
@@ -99676,14 +99620,6 @@
   "7c6062845910": {
     "name": "Replit",
     "jobs": {
-      "4b0bd35670a51f10": {
-        "title": "Senior Site Reliability Engineer",
-        "seen": "2026-09-18T05:34:29.118527"
-      },
-      "0734dc30456ebc13": {
-        "title": "Staff Site Reliability Engineer",
-        "seen": "2026-09-18T05:34:30.446824"
-      },
       "9c7c8eb4c9faf746": {
         "title": "Staff Software Engineer, Agentic Commerce & Payments",
         "seen": "2026-09-21T18:18:24.224672"
