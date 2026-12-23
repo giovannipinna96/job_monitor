@@ -6,26 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "11b4b169c2b7d067": {
-        "title": "[DH] Engineering Manager, AI Observability",
-        "seen": "2026-09-23T06:20:04.824805"
-      },
-      "33ffad39d063dc3e": {
-        "title": "Partner Success Lead",
-        "seen": "2026-09-23T06:20:06.291321"
-      },
-      "42e45451fe595d09": {
-        "title": "Program Manager, Safeguards Workforce Operations",
-        "seen": "2026-09-23T06:20:06.292037"
-      },
-      "a896b3ca7a21281a": {
-        "title": "Software Engineer, Labs",
-        "seen": "2026-09-23T06:20:06.292418"
-      },
-      "44d74a4c09317abc": {
-        "title": "Staff Software Engineer: Compute",
-        "seen": "2026-09-23T06:20:07.652940"
-      },
       "682d94b345604909": {
         "title": "Applied AI Architect, Startups",
         "seen": "2026-09-23T11:56:34.304400"
@@ -4605,20 +4585,32 @@
       "076553a390dfc4bf": {
         "title": "Technical Incident Manager, Safeguards",
         "seen": "2026-12-23T02:43:31.195440"
+      },
+      "025a9abb8b85ca3b": {
+        "title": "Capacity Deployment Lead - Data Center Operations",
+        "seen": "2026-12-23T09:34:23.811569"
+      },
+      "83457f55743c348e": {
+        "title": "Commercial Legal Specialist, Technical AI Implementation",
+        "seen": "2026-12-23T09:34:25.288215"
+      },
+      "fd7cdd4b6a7a5dd6": {
+        "title": "Head of Strategy & Operations, Hiring Programs",
+        "seen": "2026-12-23T09:34:26.614879"
+      },
+      "3dea96ce0e8ef3d7": {
+        "title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
+        "seen": "2026-12-23T09:34:26.616093"
+      },
+      "6f4c38dd8124d9b6": {
+        "title": "Technical Safeguards Enforcement Analyst, Cyber Harm",
+        "seen": "2026-12-23T09:34:27.991053"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "9e93f2c1dd538f27": {
-        "title": "Applied AI Engineer, Codex",
-        "seen": "2026-09-23T06:20:11.650020"
-      },
-      "761a179f9ba802e7": {
-        "title": "Product Manager, GTM Innovation",
-        "seen": "2026-09-23T06:20:13.021033"
-      },
       "aff957de0f06c365": {
         "title": "Account Director, Healthcare",
         "seen": "2026-09-23T11:56:41.485330"
@@ -10666,36 +10658,28 @@
       "e8333a1d8034c6d1": {
         "title": "Regulatory Operations Analyst, User Safety & Risk Operations",
         "seen": "2026-12-23T02:43:35.190369"
+      },
+      "38d9b770d4cb2865": {
+        "title": "Engineering Manager, MLE",
+        "seen": "2026-12-23T09:34:30.321795"
+      },
+      "51af7af28d80b9e2": {
+        "title": "Forward Deployed Engineer - Seoul",
+        "seen": "2026-12-23T09:34:31.694014"
+      },
+      "763b11a7a9eec12b": {
+        "title": "Head of AI Transformation, APAC",
+        "seen": "2026-12-23T09:34:33.050241"
+      },
+      "38038cdbd7b5ecd5": {
+        "title": "Head of Employee Tech & Experience (ETX)",
+        "seen": "2026-12-23T09:34:34.401619"
       }
     }
   },
   "53f544e61688": {
     "name": "Databricks",
     "jobs": {
-      "314e3793ee431735": {
-        "title": "Field Technical Program/Project Manager",
-        "seen": "2026-09-23T06:20:15.151655"
-      },
-      "0e8606556207ee0b": {
-        "title": "Program Manager, Public Sector (Commercial Legal)",
-        "seen": "2026-09-23T06:20:15.151876"
-      },
-      "205a051f9a62c4d3": {
-        "title": "Revenue Accounting Manager",
-        "seen": "2026-09-23T06:20:15.151957"
-      },
-      "44e9dc16f06539ad": {
-        "title": "Sr. Compensation Manager, R&D",
-        "seen": "2026-09-23T06:20:15.152228"
-      },
-      "0498f983f7023711": {
-        "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-        "seen": "2026-09-23T06:20:15.152383"
-      },
-      "b49ede6db4042412": {
-        "title": "Strategic Core Account Executive - Conglomerates",
-        "seen": "2026-09-23T06:20:16.486104"
-      },
       "6345664c18449a40": {
         "title": "Sr. Engagement Manager, FDE",
         "seen": "2026-09-23T11:56:43.577159"
@@ -15855,6 +15839,30 @@
       "b0ec314d7f1733c5": {
         "title": "Staff Unified Communications Engineer",
         "seen": "2026-12-23T02:43:38.722956"
+      },
+      "b069c9e860b6871e": {
+        "title": "Solutions Architect (Pre-sales) – Manufacturing & Automotive",
+        "seen": "2026-12-23T09:34:36.485259"
+      },
+      "16bf630487953f01": {
+        "title": "Solutions Architect (Pre-sales) - Utilities/ Energy",
+        "seen": "2026-12-23T09:34:36.485355"
+      },
+      "a0fd6455b3c8a3bb": {
+        "title": "Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)",
+        "seen": "2026-12-23T09:34:36.485461"
+      },
+      "9c49c5b023e7f7f7": {
+        "title": "Sr Product Manager, Employee Experience",
+        "seen": "2026-12-23T09:34:37.813715"
+      },
+      "e2c4b725f043edb6": {
+        "title": "Sr. Solutions Architect",
+        "seen": "2026-12-23T09:34:37.814005"
+      },
+      "fcef88d2291927ab": {
+        "title": "Staff Product Manager, Agentic AI Applications",
+        "seen": "2026-12-23T09:34:37.814245"
       }
     }
   },
@@ -15865,110 +15873,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "5027eaf0cf62d4c7": {
-        "title": "Competitive Intelligence Global Banking-Vice President",
-        "seen": "2026-09-23T06:20:25.285293"
-      },
-      "81ae8fd5339cb4a5": {
-        "title": "Digital Channels Middleware Platforms Product Manager - Vice President",
-        "seen": "2026-09-23T06:20:25.285396"
-      },
-      "c9fc98a8364dba4c": {
-        "title": "Lead Software Engineer Java Fullstack React AWS",
-        "seen": "2026-09-23T06:20:25.285484"
-      },
-      "3402be563d4e45de": {
-        "title": "Associate Banker, 30 Hours, Southeast Houston, TX Area - Multiple Locations",
-        "seen": "2026-09-23T06:20:26.628625"
-      },
-      "c4aa5b39f0eb8ba1": {
-        "title": "Lead Infrastructure Engineer - DMZ SD Network",
-        "seen": "2026-09-23T06:20:26.628965"
-      },
-      "1592834a6d568e9f": {
-        "title": "Reference Data Associate I- Investment Middle Office Services",
-        "seen": "2026-09-23T06:20:27.957120"
-      },
-      "5253f706b0c8f227": {
-        "title": "Olympic & Paralympic Art Director, Vice President",
-        "seen": "2026-09-23T06:20:29.299226"
-      },
-      "7244daaacebf16e0": {
-        "title": "Business Relationship Manager Senior Acquisition",
-        "seen": "2026-09-23T06:20:29.299752"
-      },
-      "dc8b088b5584ace8": {
-        "title": "Olympic & Paralympic, Copywriter, Senior Associate",
-        "seen": "2026-09-23T06:20:29.299844"
-      },
-      "b74e15291486ca88": {
-        "title": "Tech Risk and Controls Lead - Technology regulatory change management",
-        "seen": "2026-09-23T06:20:29.299926"
-      },
-      "77d775051bad990d": {
-        "title": "Tech Risk and Controls Senior Associate -  - Technology regulatory change management",
-        "seen": "2026-09-23T06:20:29.300001"
-      },
-      "cdcefcaf9e497bb9": {
-        "title": "Associate Relationship Banker - North San Jose Market -  San Jose, CA",
-        "seen": "2026-09-23T06:20:29.300072"
-      },
-      "391d6c3a7099cff6": {
-        "title": "Relationship Banker - San Joaquin Market - Oakley, CA",
-        "seen": "2026-09-23T06:20:29.300142"
-      },
-      "f1904e5965a4176e": {
-        "title": "Branch Operations Lead - State St and Hope Ave Branch - Santa Barbara, CA",
-        "seen": "2026-09-23T06:20:29.300210"
-      },
-      "1e17d9e07efddd94": {
-        "title": "Relationship Banker - San Joaquin Market - Modesto, CA",
-        "seen": "2026-09-23T06:20:29.300277"
-      },
-      "77a528c960668074": {
-        "title": "Relationship Banker - Mt Rose Hwy and Wedge Branch - Reno, NV",
-        "seen": "2026-09-23T06:20:29.300363"
-      },
-      "50ba6d92474b8e30": {
-        "title": "Lending Solutions Specialist Senior",
-        "seen": "2026-09-23T06:20:29.300425"
-      },
-      "ecfee1a4f1fb9c03": {
-        "title": "Executive Assistant, Equities Sales & Marketing",
-        "seen": "2026-09-23T06:20:29.300481"
-      },
-      "1bfac4efca6d9a89": {
-        "title": "Quant Analytics Analyst",
-        "seen": "2026-09-23T06:20:29.300536"
-      },
-      "caae13f65307a087": {
-        "title": "Director of Security Engineering- SaaS Intelligence",
-        "seen": "2026-09-23T06:20:30.636165"
-      },
-      "5678d247028f4eb5": {
-        "title": "Business Relationship Manager I - Officer",
-        "seen": "2026-09-23T06:20:31.963815"
-      },
-      "baa56c174c823119": {
-        "title": "Custody Operations - Asset Servicing Associate",
-        "seen": "2026-09-23T06:20:31.964482"
-      },
-      "c76a96cb2e4fbe3d": {
-        "title": "Automation & Continuous Improvement - Associate",
-        "seen": "2026-09-23T06:20:31.964543"
-      },
-      "b471438da41c2291": {
-        "title": "Business Assistant (all genders) - part-time",
-        "seen": "2026-09-23T06:20:31.964615"
-      },
-      "44b5f8ca4c6be725": {
-        "title": "Payments Event Marketing - Associate",
-        "seen": "2026-09-23T06:20:31.964686"
-      },
-      "b1282da38a0f02e6": {
-        "title": "Securities Services - Margin Services Product Manager - Vice President",
-        "seen": "2026-09-23T06:20:31.964748"
-      },
       "eae7d86a453922fc": {
         "title": "Quant Analytics Associate",
         "seen": "2026-09-23T11:56:53.045288"
@@ -58848,6 +58752,78 @@
       "86d62f3774027fe6": {
         "title": "Associate Banker, 40 Hours, Zionsville, IN - Zionsville Banch",
         "seen": "2026-12-23T02:43:55.154567"
+      },
+      "e403f0ecc13fa9dd": {
+        "title": "Fund Client Servicing - Associate",
+        "seen": "2026-12-23T09:34:47.405239"
+      },
+      "bb146928420488c4": {
+        "title": "Fund Servicing Associate",
+        "seen": "2026-12-23T09:34:47.405355"
+      },
+      "a30b684dad8217f6": {
+        "title": "Fund Servicing Senior Associate",
+        "seen": "2026-12-23T09:34:47.405439"
+      },
+      "b8aba7325f834158": {
+        "title": "Senior Director of Software Engineering - Credit Technology",
+        "seen": "2026-12-23T09:34:47.405505"
+      },
+      "a48caf5ecca28dbc": {
+        "title": "Branch Operations Lead - Sierra Mountain Market - Granite Bay, CA",
+        "seen": "2026-12-23T09:34:48.719221"
+      },
+      "a03f0287b16b188b": {
+        "title": "Global Documentation Management - Vice President",
+        "seen": "2026-12-23T09:34:50.044713"
+      },
+      "82173654818f4b0e": {
+        "title": "Corporate Payments Sales - Vice President - Bengaluru",
+        "seen": "2026-12-23T09:34:50.044961"
+      },
+      "c8182f48bf3f25e4": {
+        "title": "Corporate Payments Sales - Associate - Delhi",
+        "seen": "2026-12-23T09:34:50.045072"
+      },
+      "b0603150ec99a10e": {
+        "title": "Fund Servicing Associate - Reconciliation",
+        "seen": "2026-12-23T09:34:50.045205"
+      },
+      "2a6b4de27114e3ec": {
+        "title": "Customer Service Representative – Contact Center (Fresh Graduates) - Cebu",
+        "seen": "2026-12-23T09:34:50.045343"
+      },
+      "7e2c876fbf4c5764": {
+        "title": "Collections, Fraud & Account Services – Contact Center - Cebu",
+        "seen": "2026-12-23T09:34:51.396349"
+      },
+      "d820a4a2c13e01e6": {
+        "title": "Lead Software Engineer - Full Stack/AI Engineer",
+        "seen": "2026-12-23T09:34:51.396571"
+      },
+      "1d3b29cb571d0515": {
+        "title": "Asset Servicing Specialist",
+        "seen": "2026-12-23T09:34:52.732261"
+      },
+      "a5f53921d5570f9a": {
+        "title": "Lead Software Engineer, Python/Front Office Commodities",
+        "seen": "2026-12-23T09:34:52.732562"
+      },
+      "3ea92cb004d103db": {
+        "title": "Human Resource Business Advisor, Analyst – One Year Contract",
+        "seen": "2026-12-23T09:34:54.107326"
+      },
+      "434dbbd84d4f6a73": {
+        "title": "Fraud Strategy Product Manager - Vice President",
+        "seen": "2026-12-23T09:34:54.107552"
+      },
+      "7d870604a65ea8af": {
+        "title": "Data Center Operations, Technology Support, Associate",
+        "seen": "2026-12-23T09:34:54.107645"
+      },
+      "c0df436d1519998d": {
+        "title": "Sr Lead Software Engineer - Java, AWS",
+        "seen": "2026-12-23T09:34:55.431955"
       }
     }
   },
@@ -59461,6 +59437,38 @@
       "cf585e7307557802": {
         "title": "Student Assistant - Møtebooker B2B (Deltid)",
         "seen": "2026-12-22T22:17:29.965022"
+      },
+      "f491d0c96b3dcf30": {
+        "title": "Nexi Graduate Program - Product - Germany",
+        "seen": "2026-12-23T09:35:00.524813"
+      },
+      "b75e9ffa91877e43": {
+        "title": "Nexi Graduate Program - Sales - Switzerland",
+        "seen": "2026-12-23T09:35:01.848690"
+      },
+      "b0cb905e2cd104a2": {
+        "title": "Nexi Graduate Program - Operations - Switzerland",
+        "seen": "2026-12-23T09:35:03.183772"
+      },
+      "14da3917e2cd37ac": {
+        "title": "Nexi Graduate Program - COO - IT&Technology - Slovakia",
+        "seen": "2026-12-23T09:35:04.519556"
+      },
+      "e75b1802cab2a9dc": {
+        "title": "Nexi Graduate Program - Marketing - Switzerland",
+        "seen": "2026-12-23T09:35:05.838835"
+      },
+      "9c1929bb824c682e": {
+        "title": "Nexi Graduate Program - Operations - Slovakia",
+        "seen": "2026-12-23T09:35:07.171618"
+      },
+      "33967610a734872e": {
+        "title": "Nexi Graduate Program - Control Functions & Governance - Slovakia",
+        "seen": "2026-12-23T09:35:08.490103"
+      },
+      "7d0a17ae3913e761": {
+        "title": "Nexi Graduate Program - IT Engineering -  Sweden",
+        "seen": "2026-12-23T09:35:09.810955"
       }
     }
   },
@@ -59471,78 +59479,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "bb9e258d57c8bb47": {
-        "title": "Principal Program Manager, Ship With Amazon",
-        "seen": "2026-09-23T06:20:45.328633"
-      },
-      "cd64a2dae9ec66cf": {
-        "title": "Seller Ops Specialist, Global Logistics",
-        "seen": "2026-09-23T06:20:45.328729"
-      },
-      "10884a4138f8a288": {
-        "title": "Controls Engineer, Thailand Data Center Controls Deployment & Service (CDS)",
-        "seen": "2026-09-23T06:20:46.683915"
-      },
-      "b75e410600724051": {
-        "title": "Private Pricing Programs & Experience, GDSP 3PX, Private Pricing Programs & Exp",
-        "seen": "2026-09-23T06:20:48.108184"
-      },
-      "6cb75c976c9582c2": {
-        "title": "Senior Industrial Designer",
-        "seen": "2026-09-23T06:20:48.108545"
-      },
-      "496b4447b94425b1": {
-        "title": "Finance Mgr Amazon Business, Amazon Business CPS Finance Team",
-        "seen": "2026-09-23T06:20:48.108660"
-      },
-      "e90e75a589790eaa": {
-        "title": "Financial Analyst, Amazon Ads, Ads Trust",
-        "seen": "2026-09-23T06:20:48.108741"
-      },
-      "583b3855d46fb6fc": {
-        "title": "Delivery Consultant - Data Engineering, AWS Professional Services",
-        "seen": "2026-09-23T06:20:48.108924"
-      },
-      "072e6c125d01a341": {
-        "title": "Facilities Coordinator , Reliability Maintenance Engineering RME",
-        "seen": "2026-09-23T06:20:49.452613"
-      },
-      "c3658f5d9a66b719": {
-        "title": "Sr. Software Development Manager , Amazon Payment Services",
-        "seen": "2026-09-23T06:20:50.801838"
-      },
-      "d8af1d8ba81cad24": {
-        "title": "Senior Accounting Analyst, Accounting",
-        "seen": "2026-09-23T06:20:52.147477"
-      },
-      "518707f3bffa8bba": {
-        "title": "Sr. Executive- Licenses & Permits, Real Estate",
-        "seen": "2026-09-23T06:20:52.147761"
-      },
-      "8f6b0fd4b1724378": {
-        "title": "Software Development Engineer, AI Trust & Innovation",
-        "seen": "2026-09-23T06:20:52.147875"
-      },
-      "bc24d02a9780c792": {
-        "title": "Operations Team Lead, GSF Prime Now FC",
-        "seen": "2026-09-23T06:20:53.511467"
-      },
-      "2484d20de321c4a3": {
-        "title": "Multi-lingual ES - Spanish, Global Security Operations Center",
-        "seen": "2026-09-23T06:20:53.511745"
-      },
-      "0fbb961eb8abbc3f": {
-        "title": "Multi-lingual Escalation Specialist, Global Security Operations Center",
-        "seen": "2026-09-23T06:20:53.511846"
-      },
-      "b69b1189d8007620": {
-        "title": "Operations Supervisor (Process Assistant), Inbound - Day Shift",
-        "seen": "2026-09-23T06:20:53.511941"
-      },
-      "e238eb67b47bdd74": {
-        "title": "Program Manager II, Flex SLS",
-        "seen": "2026-09-23T06:20:53.512031"
-      },
       "09a73eaacd0c03c6": {
         "title": "Consumer Communications Manager (12-month FTC), Belgium Communications",
         "seen": "2026-09-23T11:57:21.430884"
@@ -91018,24 +90954,68 @@
       "eaa71642b021f168": {
         "title": "Operations Manager",
         "seen": "2026-12-23T02:44:24.887779"
+      },
+      "cde5b2128bb2690a": {
+        "title": "WHS Intern",
+        "seen": "2026-12-23T09:35:20.361459"
+      },
+      "cf369e1509b58e9c": {
+        "title": "Technical Account Manager, Enterprise Support, AWS Enterprise Support, ASEAN",
+        "seen": "2026-12-23T09:35:21.692059"
+      },
+      "74fa1dd86a47cca3": {
+        "title": "Executive Assistant II, Seller Fulfillment Technology",
+        "seen": "2026-12-23T09:35:21.692303"
+      },
+      "96d14a38bd54d6c7": {
+        "title": "Staff Pharmacist, Amazon Pharmacy",
+        "seen": "2026-12-23T09:35:21.692405"
+      },
+      "3316eb0af859660f": {
+        "title": "Overnight Staff Pharmacist, Amazon Pharmacy",
+        "seen": "2026-12-23T09:35:21.692495"
+      },
+      "c5e7da63f1ae4649": {
+        "title": "SSL Functional Tech III, Amazon Leo, Space Simulation Lab",
+        "seen": "2026-12-23T09:35:21.692591"
+      },
+      "5a53929dcc0bf4db": {
+        "title": "Business Analyst II, GFS PPT",
+        "seen": "2026-12-23T09:35:21.692728"
+      },
+      "8dbbed5dce3c576b": {
+        "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+        "seen": "2026-12-23T09:35:21.692913"
+      },
+      "da28aa1fe77057fb": {
+        "title": "Product Design Engineer, Asia Development Center",
+        "seen": "2026-12-23T09:35:23.016721"
+      },
+      "7a9a21ac27e38e6d": {
+        "title": "Data Engineer II, Veritas, Security Tools Foundation",
+        "seen": "2026-12-23T09:35:24.349838"
+      },
+      "46c8ce34e27cbd00": {
+        "title": "Junior SI/PI and Packaging Engineer",
+        "seen": "2026-12-23T09:35:25.675412"
+      },
+      "466b2d16bf80cb48": {
+        "title": "Account Executive (New Seller Recruiting), KR Global Expansion, EU Marketplace",
+        "seen": "2026-12-23T09:35:27.014925"
+      },
+      "7a6ddfb8c09c630c": {
+        "title": "Delivery Station Customer Service Associate, DSL",
+        "seen": "2026-12-23T09:35:27.015232"
+      },
+      "f7a90c54f3f21262": {
+        "title": "Account Manager, Channel Sales",
+        "seen": "2026-12-23T09:35:27.015349"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "fc778121c72b64fd": {
-        "title": "Account Executive Product - Link",
-        "seen": "2026-09-23T06:20:59.625990"
-      },
-      "5d0546165ac390a9": {
-        "title": "Frontend Engineer, Data Product Experiences",
-        "seen": "2026-09-23T06:20:59.626495"
-      },
-      "dbef731747da28c7": {
-        "title": "Integration Reliability Engineer, Technical Operations",
-        "seen": "2026-09-23T06:21:00.975898"
-      },
       "58f7ea3306b4795a": {
         "title": "Product Designer, Design Systems",
         "seen": "2026-09-23T11:57:45.523831"
@@ -96183,6 +96163,14 @@
       "ea1954500139b171": {
         "title": "Manager, Customer Success Platforms",
         "seen": "2026-12-23T02:44:32.501742"
+      },
+      "73b6e02a4a21efc2": {
+        "title": "Editorial Director, Brand & Creative Partnerships",
+        "seen": "2026-12-23T09:35:33.285279"
+      },
+      "de5176cf7a09a28a": {
+        "title": "Sales Manager, Velocity Platforms, Hunter",
+        "seen": "2026-12-23T09:35:33.285729"
       }
     }
   },
@@ -96385,32 +96373,7 @@
   },
   "c7ec014dc4b7": {
     "name": "SAP",
-    "jobs": {
-      "c95ae17565473bcd": {
-        "title": "IT Technology Services Specialist - SAP BASIS",
-        "seen": "2026-09-23T06:21:18.932775"
-      },
-      "635fa745bbe0958d": {
-        "title": "Programa Inclusion to Grow - Entry level (Administración, ventas, consultoría",
-        "seen": "2026-09-23T06:21:18.932866"
-      },
-      "330e7de3254c955b": {
-        "title": "Senior Full‑Stack Developer - SAP Concur Platform",
-        "seen": "2026-09-23T06:21:18.932948"
-      },
-      "7848f18fa0630721": {
-        "title": "MM Senior Account Executive",
-        "seen": "2026-09-23T06:21:18.933019"
-      },
-      "53db610ea1008ee5": {
-        "title": "Platform Engineer - Java Developer & Elastic Search",
-        "seen": "2026-09-23T06:21:18.933103"
-      },
-      "6b5eeca6f3eec4b9": {
-        "title": "Solution Advisor - SAP Academy for Customer Success - Sweden (Hybrid)",
-        "seen": "2026-09-23T06:21:20.275765"
-      }
-    }
+    "jobs": {}
   },
   "3df76dfa5d78": {
     "name": "UBS",
@@ -96419,10 +96382,6 @@
   "78809db9be44": {
     "name": "BlackRock",
     "jobs": {
-      "7bfc95b74aa1f882": {
-        "title": "Investment Operations Specialist, US Wealth Advisory, Associate",
-        "seen": "2026-09-23T06:21:27.917511"
-      },
       "457e756644ad2b95": {
         "title": "Vice President, Technology Product Manager",
         "seen": "2026-09-23T11:58:03.995842"
@@ -100299,10 +100258,6 @@
   "003aec820ad1": {
     "name": "LangChain",
     "jobs": {
-      "33d7f31e545e14fd": {
-        "title": "Enterprise Account Executive (AZ)",
-        "seen": "2026-09-23T06:21:51.210520"
-      },
       "0b7dc2f17910ac46": {
         "title": "Commercial Account Executive - Southern EMEA",
         "seen": "2026-09-23T11:58:28.624322"
