@@ -6,14 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "b837c1d22c54ea23": {
-        "title": "Manager, Web Engineering",
-        "seen": "2026-09-30T02:17:40.886922"
-      },
-      "d4bf0cc78b7e76b4": {
-        "title": "Staff+ Software Engineer, Account Abuse",
-        "seen": "2026-09-30T02:17:42.345415"
-      },
       "6f5628e943af81a9": {
         "title": "Customer Marketing Manager, Special Projects",
         "seen": "2026-09-30T08:52:22.905253"
@@ -4445,24 +4437,48 @@
       "b6062aeee72b1b43": {
         "title": "Applied AI Architects, Partner",
         "seen": "2026-12-29T23:51:20.331799"
+      },
+      "2fd4797aae77dfa7": {
+        "title": "[Expression of Interest] Research Engineer / Scientist, Alignment - London",
+        "seen": "2026-12-30T04:58:18.139894"
+      },
+      "709eac085918e490": {
+        "title": "Field Executive Architect",
+        "seen": "2026-12-30T04:58:19.608346"
+      },
+      "688837e6cc3dc939": {
+        "title": "Policy Advocacy - Political Research",
+        "seen": "2026-12-30T04:58:19.608770"
+      },
+      "8fb09c3d36f6fb30": {
+        "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
+        "seen": "2026-12-30T04:58:21.019753"
+      },
+      "a581b24c13da14d7": {
+        "title": "Research Engineer / Research Scientist, RL Frontiers",
+        "seen": "2026-12-30T04:58:22.397881"
+      },
+      "bdb7f8070cf178c6": {
+        "title": "Research Engineer / Scientist, Alignment",
+        "seen": "2026-12-30T04:58:23.795123"
+      },
+      "37e59d52fb581896": {
+        "title": "Research Engineer, Visual Knowledge Work",
+        "seen": "2026-12-30T04:58:25.179650"
+      },
+      "8a769c4687942096": {
+        "title": "Staff / Senior Physical Security Systems Engineer",
+        "seen": "2026-12-30T04:58:26.567196"
+      },
+      "acdd3b2ba34a2e87": {
+        "title": "Staff / Senior Software Engineer, Security Fusion Platform",
+        "seen": "2026-12-30T04:58:27.952005"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "aa2413117475ea3a": {
-        "title": "Customer Success Manager, Ads Solutions (Los Angeles)",
-        "seen": "2026-09-30T02:17:46.194789"
-      },
-      "6a60dd1d8d7b60aa": {
-        "title": "Integrated Marketing Manager, AI Impact",
-        "seen": "2026-09-30T02:17:46.195047"
-      },
-      "5daf682c1e1273f5": {
-        "title": "Senior Manager, Procurement Operations",
-        "seen": "2026-09-30T02:17:47.578952"
-      },
       "40f0d5709bc8d537": {
         "title": "Agent Standards Architect, Global Affairs",
         "seen": "2026-09-30T08:52:26.671319"
@@ -10218,28 +10234,24 @@
       "8ec0d8acf5ce9ab6": {
         "title": "Deal Operations, AMER",
         "seen": "2026-12-29T23:51:24.577329"
+      },
+      "ee12b73d96bf0023": {
+        "title": "AI Support Engineer - Singapore (Weekend Shift)",
+        "seen": "2026-12-30T04:58:31.941750"
+      },
+      "8f00bad848ecc763": {
+        "title": "AI Support Engineer - Tokyo (Weekend Shift)",
+        "seen": "2026-12-30T04:58:33.318067"
+      },
+      "65e37204080022ca": {
+        "title": "Software Engineer, Implicit Signals",
+        "seen": "2026-12-30T04:58:34.711934"
       }
     }
   },
   "53f544e61688": {
     "name": "Databricks",
     "jobs": {
-      "0637194f1d534f49": {
-        "title": "Incident Manager",
-        "seen": "2026-09-30T02:17:49.697547"
-      },
-      "6ffe1119022ab424": {
-        "title": "Manager, Field Engineering - Global Telecommunications",
-        "seen": "2026-09-30T02:17:49.697649"
-      },
-      "98aa7d45d2922521": {
-        "title": "Sr. Delivery Solutions Architect",
-        "seen": "2026-09-30T02:17:51.079012"
-      },
-      "4d1a55e62932e5b1": {
-        "title": "Sr. Engagement Manager, Forward Deployed Engineering - Public Sector",
-        "seen": "2026-09-30T02:17:51.079357"
-      },
       "64785fad1464142a": {
         "title": "IT Software Engineer, Infrastructure",
         "seen": "2026-09-30T08:52:32.737202"
@@ -15295,6 +15307,18 @@
       "c06952696339f1f3": {
         "title": "Sr. Strategic Core Account Executive - Telco",
         "seen": "2026-12-29T23:51:26.649213"
+      },
+      "fec6763c58b9e399": {
+        "title": "Account Executive",
+        "seen": "2026-12-30T04:58:38.228036"
+      },
+      "6d269fa4faa6adec": {
+        "title": "Delivery Solutions Architect - Financial Services",
+        "seen": "2026-12-30T04:58:38.228135"
+      },
+      "a5c958acde1a8a3d": {
+        "title": "Staff Product Designer, Agentic Coding",
+        "seen": "2026-12-30T04:58:38.228544"
       }
     }
   },
@@ -15305,22 +15329,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "7d9432edef1f7a63": {
-        "title": "Business Support Change Management - Analyst",
-        "seen": "2026-09-30T02:18:00.627604"
-      },
-      "8981fd87faf22d61": {
-        "title": "Relationship Banker - South Lake Tahoe Branch - South Lake Tahoe, CA",
-        "seen": "2026-09-30T02:18:00.627665"
-      },
-      "7712a04fe161ad25": {
-        "title": "Centralized Research Group (CRG) Vice President – Buenos Aires",
-        "seen": "2026-09-30T02:18:00.627699"
-      },
-      "09582f1eca4e709c": {
-        "title": "Relationship Banker - Central Palm Beach Broward Market - Boca Raton, FL",
-        "seen": "2026-09-30T02:18:02.072010"
-      },
       "b5798151a988a4e9": {
         "title": "Software Engineer III - ServiceNow Developer",
         "seen": "2026-09-30T08:52:42.576140"
@@ -55760,6 +55768,10 @@
       "b8daa636ad479b72": {
         "title": "Business Relationship Manager I - Officer",
         "seen": "2026-12-29T23:51:36.212605"
+      },
+      "90d68ae2c0112b13": {
+        "title": "Associate Banker, 30 Hours, Irvine Area - Multiple locations",
+        "seen": "2026-12-30T04:58:47.767780"
       }
     }
   },
@@ -56485,6 +56497,10 @@
       "d0c27bfc749ca663": {
         "title": "SME Field Sales Specialist - Area Nord Ovest",
         "seen": "2026-12-23T22:02:05.394055"
+      },
+      "2d8e8e4002b1cb21": {
+        "title": "Group Financial Controller",
+        "seen": "2026-12-30T04:58:51.562386"
       }
     }
   },
@@ -56495,38 +56511,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "b0de3bbab659db69": {
-        "title": "My HR Live Support Specialty Advisor (S)",
-        "seen": "2026-09-30T02:18:15.367797"
-      },
-      "9c434bbad17a016b": {
-        "title": "Certified Pharmacy Technician, Amazon Pharmacy",
-        "seen": "2026-09-30T02:18:15.367847"
-      },
-      "73bb985f9b9e05f1": {
-        "title": "Senior Specialist Solutions Architect, Security, APJC Customer Security",
-        "seen": "2026-09-30T02:18:15.367891"
-      },
-      "4113c679ced4df3a": {
-        "title": "Software Development Engineer II,  Intelligent Cloud Hosting (ICON)",
-        "seen": "2026-09-30T02:18:15.367996"
-      },
-      "36ad178359764c0e": {
-        "title": "Sr Solutions Architect, AWS Industries India - Strat Acc.",
-        "seen": "2026-09-30T02:18:16.787446"
-      },
-      "f4da6034a4ede8e0": {
-        "title": "Office Manager, ICN",
-        "seen": "2026-09-30T02:18:16.787766"
-      },
-      "3f880d31d1120eea": {
-        "title": "Senior Manager PMT-ES, AWS Payments and Fraud Prevention",
-        "seen": "2026-09-30T02:18:16.787864"
-      },
-      "9cdcc02f7286f127": {
-        "title": "Principal Solutions Architect, HCLS",
-        "seen": "2026-09-30T02:18:16.787943"
-      },
       "45e72576df1f12b4": {
         "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
         "seen": "2026-09-30T08:53:16.879083"
@@ -86354,16 +86338,32 @@
       "70f257c681943c8c": {
         "title": "ASIC Characterization Engineer, Silicon Operations",
         "seen": "2026-12-29T23:52:01.438423"
+      },
+      "d694678f55303fd2": {
+        "title": "Certified Pharmacy Technician, Amazon Pharmacy",
+        "seen": "2026-12-30T04:59:01.772768"
+      },
+      "5cbb2591ee7f92dc": {
+        "title": "Sr.SDE",
+        "seen": "2026-12-30T04:59:01.772853"
+      },
+      "12c31465dbe9cd22": {
+        "title": "Site Leader",
+        "seen": "2026-12-30T04:59:01.772899"
+      },
+      "6807521780bba75f": {
+        "title": "Sr. Technical Program Manager, Account Integrity",
+        "seen": "2026-12-30T04:59:01.772968"
+      },
+      "0ae8eac04059f595": {
+        "title": "Corporate Counsel, AWS Legal",
+        "seen": "2026-12-30T04:59:01.773059"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "c1c95e01f8b4b695": {
-        "title": "Full Stack Engineer, Support Experience (Greater China Support)",
-        "seen": "2026-09-30T02:18:22.943623"
-      },
       "c3d0ab5ab6d19d4c": {
         "title": "Fullstack Engineer, Payments and Risk",
         "seen": "2026-09-30T08:53:37.765400"
@@ -91231,6 +91231,14 @@
       "b577193803ac4c8b": {
         "title": "Specialist Solutions Architect, Money Management",
         "seen": "2026-12-29T23:52:08.943503"
+      },
+      "7ecf47de260b4c20": {
+        "title": "Finance and Strategy Partner",
+        "seen": "2026-12-30T04:59:07.881009"
+      },
+      "1d34474530c2ee12": {
+        "title": "M&A/Integration Accounting Lead",
+        "seen": "2026-12-30T04:59:07.881132"
       }
     }
   },
@@ -93615,10 +93623,6 @@
   "7c6062845910": {
     "name": "Replit",
     "jobs": {
-      "6ab06c0ed8b2ac21": {
-        "title": "Senior Software Engineer, Replit Cloud",
-        "seen": "2026-09-30T02:18:47.404511"
-      },
       "adfae30c572211c1": {
         "title": "Head of Marketing Strategy & Operations",
         "seen": "2026-09-30T15:39:51.794284"
@@ -95669,16 +95673,16 @@
       "baace45c0b23a875": {
         "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
         "seen": "2026-12-27T21:16:20.394100"
+      },
+      "943bc0b6b5580d3e": {
+        "title": "Federal Account Executive",
+        "seen": "2026-12-30T04:59:45.193940"
       }
     }
   },
   "9980a5cc8665": {
     "name": "Netflix",
     "jobs": {
-      "a01d442b17ebc173": {
-        "title": "Analytics Engineer 5 - Ads Technical Measurement and Quality",
-        "seen": "2026-09-30T02:19:10.847532"
-      },
       "b860b1ac0bdd4b3e": {
         "title": "Stage Specialist, Studio Management - Brooklyn",
         "seen": "2026-10-01T19:19:30.907399"
