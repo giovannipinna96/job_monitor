@@ -6,10 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "c481ccd3a6f06ad9": {
-        "title": "Corporate Finance & Strategy, Public Benefit & Global Affairs",
-        "seen": "2026-10-01T06:20:58.169115"
-      },
       "d55e0bfa3111e7b9": {
         "title": "Growth Account Executive, Startups",
         "seen": "2026-10-01T13:44:00.329541"
@@ -4433,16 +4429,16 @@
       "d4bf0cc78b7e76b4": {
         "title": "Staff+ Software Engineer, Account Abuse",
         "seen": "2026-12-30T12:38:47.868416"
+      },
+      "57073b17fbc69a6d": {
+        "title": "Staff+ Software Engineer, Billing Platform",
+        "seen": "2026-12-31T08:19:30.894041"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "eda272bb2a657939": {
-        "title": "Technical Sourcer, Research SWE",
-        "seen": "2026-10-01T06:21:02.227610"
-      },
       "33b430409bbd868a": {
         "title": "Manager, Applied AI Architect (India)",
         "seen": "2026-10-01T13:44:02.707263"
@@ -10162,24 +10158,20 @@
       "7945f611f6747e71": {
         "title": "Applied Risk Standards Architect",
         "seen": "2026-12-30T20:02:55.982718"
+      },
+      "03395cc03676784d": {
+        "title": "Engineering Technician, Actuators",
+        "seen": "2026-12-31T08:19:35.037191"
+      },
+      "472bbaf3243382e8": {
+        "title": "Physical Network & Structured Cabling Engineer",
+        "seen": "2026-12-31T08:19:36.426744"
       }
     }
   },
   "53f544e61688": {
     "name": "Databricks",
     "jobs": {
-      "08c0f6b44383368f": {
-        "title": "Chief of Staff to the CMO",
-        "seen": "2026-10-01T06:21:05.854029"
-      },
-      "9e1f3f6f320e5c12": {
-        "title": "Sr. Delivery Partner Manager, FDE",
-        "seen": "2026-10-01T06:21:05.854647"
-      },
-      "2b486e0ea8b9cfc8": {
-        "title": "Sr. Manager, AI Forward Deployed Engineering",
-        "seen": "2026-10-01T06:21:05.854812"
-      },
       "e891eb1db3ef4acc": {
         "title": "Business Development Representative (French-speaking)",
         "seen": "2026-10-01T13:44:06.363243"
@@ -15187,6 +15179,14 @@
       "6d617bbcb18dac6e": {
         "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
         "seen": "2026-12-30T20:02:59.705296"
+      },
+      "44588e74cf770403": {
+        "title": "Manager - FDE (Forward Deployed Engineering)",
+        "seen": "2026-12-31T08:19:40.070534"
+      },
+      "de6043044473fbae": {
+        "title": "P2P Data & Automation Lead",
+        "seen": "2026-12-31T08:19:41.480538"
       }
     }
   },
@@ -15197,114 +15197,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "abe1dedceb9e5b29": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Palmdale / Lancaster, CA (area)",
-        "seen": "2026-10-01T06:21:16.152844"
-      },
-      "11c4597a0120e663": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Northridge / Santa Clarita, CA (area)",
-        "seen": "2026-10-01T06:21:16.152938"
-      },
-      "8b29eaa919ac4574": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Beverly Hills, CA (area)",
-        "seen": "2026-10-01T06:21:16.153017"
-      },
-      "c8308fee65ac783f": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - North Central San Diego, CA (area)",
-        "seen": "2026-10-01T06:21:16.153098"
-      },
-      "fc46c34fb6ac787c": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - West Los Angeles, CA (area)",
-        "seen": "2026-10-01T06:21:16.153165"
-      },
-      "20d2aa2649443f2c": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - East San Fernando Valley, CA (area)",
-        "seen": "2026-10-01T06:21:16.153227"
-      },
-      "ad408cee5d2b7a75": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - South San Diego, CA (area)",
-        "seen": "2026-10-01T06:21:16.153290"
-      },
-      "fe3f722d6b37d256": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Altoona, IA",
-        "seen": "2026-10-01T06:21:16.153350"
-      },
-      "04be5f3870714022": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Saint Louis, MO (West County Area)",
-        "seen": "2026-10-01T06:21:16.153411"
-      },
-      "662667501980d347": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Waterloo, IA",
-        "seen": "2026-10-01T06:21:17.660364"
-      },
-      "92de3036eccb58ee": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Moline, IL (Quad Cities area)",
-        "seen": "2026-10-01T06:21:17.660714"
-      },
-      "75ffc7e739ec8c03": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Rochester, MN",
-        "seen": "2026-10-01T06:21:17.660792"
-      },
-      "1a40d97de9522263": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Sioux Falls, SD",
-        "seen": "2026-10-01T06:21:17.660885"
-      },
-      "d586d61e89eec1f2": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Omaha, NE",
-        "seen": "2026-10-01T06:21:17.660966"
-      },
-      "94fafd09b34be90f": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Lincoln, NE (area)",
-        "seen": "2026-10-01T06:21:17.661042"
-      },
-      "d1356a0c10c4e4f3": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Wichita, KS (including surrounding areas)",
-        "seen": "2026-10-01T06:21:17.661127"
-      },
-      "b44b61ed2727f17d": {
-        "title": "J.P. Morgan Wealth Management – Private Client Advisor - Springfield, MO (Including surrounding areas)",
-        "seen": "2026-10-01T06:21:17.661203"
-      },
-      "ddb863df376a72c2": {
-        "title": "Lead Software Engineer",
-        "seen": "2026-10-01T06:21:17.661271"
-      },
-      "9ef9a3f0b3722ad9": {
-        "title": "Team Leader, Reserve Travel Design Chase Travel (Hybrid - Heathrow, FL)",
-        "seen": "2026-10-01T06:21:19.212352"
-      },
-      "33efde4d32554dba": {
-        "title": "Senior Manager of Software Engineering",
-        "seen": "2026-10-01T06:21:19.212978"
-      },
-      "4d1bf0220a49473b": {
-        "title": "Assessments & Exercises - Cybersecurity Solutions Engineer",
-        "seen": "2026-10-01T06:21:21.922474"
-      },
-      "a89c4f689763eb35": {
-        "title": "Asset Servicing Associate - Custody Operations",
-        "seen": "2026-10-01T06:21:23.492024"
-      },
-      "423275f09e870ebd": {
-        "title": "Vice President - Executive Support and Administrative Manager (APAC/EMEA)",
-        "seen": "2026-10-01T06:21:23.492381"
-      },
-      "4d42943d9c03d657": {
-        "title": "Senior Product Associate, Card Installments",
-        "seen": "2026-10-01T06:21:23.492511"
-      },
-      "766ab5936dc0368d": {
-        "title": "J.P. Morgan Wealth Management - Market Director of Wealth - San Gabriel Market, CA",
-        "seen": "2026-10-01T06:21:23.492605"
-      },
-      "c81f358227da490d": {
-        "title": "Software Engineer II - Java, Observability, OTel, Dynatrace",
-        "seen": "2026-10-01T06:21:23.492689"
-      },
-      "8211e0966d83c235": {
-        "title": "AI/ML Data and Analytics - Strategic Product Manager, Vice President",
-        "seen": "2026-10-01T06:21:24.993050"
-      },
       "53d05379be9728df": {
         "title": "2027 Markets Summer Analyst Program - Research",
         "seen": "2026-10-01T13:44:16.052052"
@@ -55188,6 +55080,50 @@
       "1c03391685f510af": {
         "title": "J.P. Morgan Wealth Management – Private Client Advisor - Northridge and Santa Clarita, CA (area)",
         "seen": "2026-12-31T01:14:15.361137"
+      },
+      "7ca3a9346d853045": {
+        "title": "Digital Marketing Business Analyst",
+        "seen": "2026-12-31T08:19:51.518110"
+      },
+      "9e31eb4781e914b4": {
+        "title": "Customer Engagement Marketing Strategy Lead - Vice President",
+        "seen": "2026-12-31T08:19:51.518174"
+      },
+      "96b6d0ceae7bc08e": {
+        "title": "Operations Automation Analyst",
+        "seen": "2026-12-31T08:19:51.518229"
+      },
+      "28db0bd326691775": {
+        "title": "Senior Associate, Customer Engagement Marketing",
+        "seen": "2026-12-31T08:19:51.518271"
+      },
+      "a7cf6ad5d14a71e0": {
+        "title": "9 Month Contract - Cash Operations Specialist",
+        "seen": "2026-12-31T08:19:51.518313"
+      },
+      "9bff8d4c2a2e4e16": {
+        "title": "Client Data Operations Associate",
+        "seen": "2026-12-31T08:19:51.518354"
+      },
+      "e267b69b8343e706": {
+        "title": "Fund Servicing Associate",
+        "seen": "2026-12-31T08:19:52.942601"
+      },
+      "cb10dd8d7fc57f8c": {
+        "title": "Branch Manager - Firestone Branch - Firestone, CO",
+        "seen": "2026-12-31T08:19:52.942814"
+      },
+      "51621c48b5523bb4": {
+        "title": "Asset Management - Consultant Advisor - Associate",
+        "seen": "2026-12-31T08:19:52.942880"
+      },
+      "1a62a9dc51e03d29": {
+        "title": "Relationship Banker - Southcenter Branch, Tukwila, WA",
+        "seen": "2026-12-31T08:19:52.942949"
+      },
+      "470b8873db632679": {
+        "title": "Relationship Banker - Port Orchard Branch - Port Orchard, WA",
+        "seen": "2026-12-31T08:19:52.942992"
       }
     }
   },
@@ -55923,58 +55859,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "eb84fa3097dfdccf": {
-        "title": "Delivery Consultant, AWS Professional Services",
-        "seen": "2026-10-01T06:21:38.919959"
-      },
-      "c77616763838ff69": {
-        "title": "Principal Tech Ops Engineer, AWS Rack Manufacturing",
-        "seen": "2026-10-01T06:21:38.920040"
-      },
-      "669dc8ca10a80251": {
-        "title": "Data Center Security Manager, Data Center Security",
-        "seen": "2026-10-01T06:21:40.423036"
-      },
-      "06196f72db960d3b": {
-        "title": "Principal Strategist, Energy & Water Infrastructure, Energy & Water - Asia Pacific Region",
-        "seen": "2026-10-01T06:21:41.928208"
-      },
-      "cb67f9fd8e1186bb": {
-        "title": "Community Engagement Manager, AWS InCommunities, AWS InCommunities",
-        "seen": "2026-10-01T06:21:41.928525"
-      },
-      "cc28125b66680c15": {
-        "title": "Site Safety Coordinator / セーフティコーディネーター , Workplace Health and Safety",
-        "seen": "2026-10-01T06:21:41.928799"
-      },
-      "ad5fa8e0e3b9f7b0": {
-        "title": "Ads Product Marketing Manager, Prime Video AUNZ",
-        "seen": "2026-10-01T06:21:41.928882"
-      },
-      "b96ec240589fa4ad": {
-        "title": "Technical Account Manager, Enterprise Support, ES – APJC-ASEAN",
-        "seen": "2026-10-01T06:21:41.928974"
-      },
-      "dbee734be9baaac3": {
-        "title": "Software Development Engineer, Agentic AI",
-        "seen": "2026-10-01T06:21:41.929046"
-      },
-      "d2fe3b79054cfbcd": {
-        "title": "Sr Data Scientist, Amazon - Vertical Ads",
-        "seen": "2026-10-01T06:21:43.434866"
-      },
-      "1abc318e59822079": {
-        "title": "DCO-Adamstown In-Person Hiring Event , DCC Communities",
-        "seen": "2026-10-01T06:21:44.927970"
-      },
-      "ab54e45da9e0e8e8": {
-        "title": "US Field Services Lead, Amazon Leo",
-        "seen": "2026-10-01T06:21:44.928216"
-      },
-      "ba5d5d6f9be6f2a4": {
-        "title": "Workplace Health and Safety Officer, Workplace Health and Safety",
-        "seen": "2026-10-01T06:21:44.928369"
-      },
       "36a4c1fc9b066331": {
         "title": "Area Manager II, YVR4",
         "seen": "2026-10-01T13:44:48.545168"
@@ -85618,16 +85502,48 @@
       "c6ed76be72168840": {
         "title": "Senior Data Center Network Installation Technician, Data Center Infrastructure Delivery",
         "seen": "2026-12-31T01:14:36.989210"
+      },
+      "4ee770e1ac7b5830": {
+        "title": "Silicon & Systems Engineer",
+        "seen": "2026-12-31T08:20:06.234271"
+      },
+      "4e9c66f721342944": {
+        "title": "Software Development Engineer II, AWS Compliance & Security Assurance, AWS Compliance & Security Assurance",
+        "seen": "2026-12-31T08:20:07.737858"
+      },
+      "5b28d32ef875b37b": {
+        "title": "Principal Account Executive, Professional Services",
+        "seen": "2026-12-31T08:20:09.185346"
+      },
+      "46de0a9d1265bb22": {
+        "title": "Security Industry Specialist (SIS), Compliance Assessments (L5), Compliance Operations",
+        "seen": "2026-12-31T08:20:09.185559"
+      },
+      "a543f57380e74a87": {
+        "title": "Senior Production Planner, Amazon Manufacturing Services",
+        "seen": "2026-12-31T08:20:09.185685"
+      },
+      "bdf9780c2f0a9abc": {
+        "title": "Sr Account Executive, Professional Services",
+        "seen": "2026-12-31T08:20:09.185727"
+      },
+      "50e90623af727faa": {
+        "title": "Associate Community Manager, Selling Partner Communities",
+        "seen": "2026-12-31T08:20:09.185836"
+      },
+      "c01b9a0c8bfa9799": {
+        "title": "Site lead, Amazon Last Mile",
+        "seen": "2026-12-31T08:20:09.185921"
+      },
+      "8c83f103dd86eee1": {
+        "title": "ACT Ops Associate, GM Field",
+        "seen": "2026-12-31T08:20:09.185973"
       }
     }
   },
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "d26362079a19f8c2": {
-        "title": "Data Scientist",
-        "seen": "2026-10-01T06:21:51.024499"
-      },
       "ad5d3b28dae4c724": {
         "title": "Account Executive, Platforms (Nordic Region)",
         "seen": "2026-10-01T13:45:15.746517"
@@ -90447,6 +90363,18 @@
       "0bafa7cd76583a5d": {
         "title": "Staff Engineer, Revenue Experiences",
         "seen": "2026-12-31T01:14:46.277023"
+      },
+      "352072c42f5c5d86": {
+        "title": "Full Stack Engineer, Enterprise Engineering",
+        "seen": "2026-12-31T08:20:16.746489"
+      },
+      "5ed751afa900eaf0": {
+        "title": "High School Internship, Software Engineering (Summer 2027)",
+        "seen": "2026-12-31T08:20:18.156503"
+      },
+      "4c34d0eaf038ded8": {
+        "title": "Software Engineer, Metronome Infrastructure",
+        "seen": "2026-12-31T08:20:19.539996"
       }
     }
   },
@@ -90622,14 +90550,6 @@
   "78809db9be44": {
     "name": "BlackRock",
     "jobs": {
-      "f8f9291b12522e72": {
-        "title": "Channel Marketing, Vice President – Japan Marketing",
-        "seen": "2026-10-01T06:22:11.821010"
-      },
-      "3247f935e4440dba": {
-        "title": "Veterans Transition Program Associate, Cyber Operations Engineer",
-        "seen": "2026-10-01T06:22:11.821557"
-      },
       "91520749489b4915": {
         "title": "Private Markets Analytics, Associate",
         "seen": "2026-10-01T13:45:38.747918"
@@ -92765,6 +92685,26 @@
       "ea2eaf2ec9b71170": {
         "title": "Japan Fixed Income & Credit Portfolio Manager, Managing Director",
         "seen": "2026-12-30T12:39:55.377285"
+      },
+      "d6019f0b854c861d": {
+        "title": "AI and Security Architect, Director",
+        "seen": "2026-12-31T08:20:39.203921"
+      },
+      "949c0929479f0a0b": {
+        "title": "Vice President, ETF Change Manager",
+        "seen": "2026-12-31T08:20:40.662220"
+      },
+      "1c8963251dadc5eb": {
+        "title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - New York",
+        "seen": "2026-12-31T08:20:40.662449"
+      },
+      "649176dfe93f777c": {
+        "title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - New York",
+        "seen": "2026-12-31T08:20:42.101778"
+      },
+      "0ad0a29efe66ece4": {
+        "title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - San Francisco",
+        "seen": "2026-12-31T08:20:43.525584"
       }
     }
   },
