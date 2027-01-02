@@ -6,14 +6,6 @@
   "ed2fea193ef2": {
     "name": "Anthropic",
     "jobs": {
-      "f3fd0e810e679449": {
-        "title": "Program Manager, Safeguards Policy, Enforcement, and Threat Intelligence",
-        "seen": "2026-10-03T04:18:47.572880"
-      },
-      "643952333e000939": {
-        "title": "Security Audit & Controls, Security GRC",
-        "seen": "2026-10-03T04:18:47.573075"
-      },
       "5b017730ebbfb79b": {
         "title": "Enterprise Account Executive - Healthcare & Life Science",
         "seen": "2026-10-05T02:17:19.967527"
@@ -4373,24 +4365,24 @@
       "493fa5ba6c5e7982": {
         "title": "Growth Account Executive, Startups",
         "seen": "2027-01-02T00:53:05.803886"
+      },
+      "9abaa84561ef08fc": {
+        "title": "Research Engineer, Life Sciences",
+        "seen": "2027-01-02T07:30:07.189652"
+      },
+      "38c58675d5dd7834": {
+        "title": "Staff Research Engineer, Multi-Agent Scaling",
+        "seen": "2027-01-02T07:30:08.713542"
+      },
+      "9df669fdb22d8ec2": {
+        "title": "Strategic Business Development Lead",
+        "seen": "2027-01-02T07:30:10.034114"
       }
     }
   },
   "0351bf9839e1": {
     "name": "OpenAI",
     "jobs": {
-      "09c849147beefc5f": {
-        "title": "Applied AI Engineer, API Platform, Digital Natives",
-        "seen": "2026-10-03T04:18:50.210834"
-      },
-      "9680798fe20082b3": {
-        "title": "Integrated Marketing Manager, Hardware",
-        "seen": "2026-10-03T04:18:51.810939"
-      },
-      "cfcc7fa3b3d72d8d": {
-        "title": "Total Rewards Business Partner, APAC",
-        "seen": "2026-10-03T04:18:51.812083"
-      },
       "0a201c6ff5794ac9": {
         "title": "Full Stack Engineer, Enterprise Expansions",
         "seen": "2026-10-03T09:59:22.004505"
@@ -10030,6 +10022,14 @@
       "a52e8d0fbff1587a": {
         "title": "Strategic Sourcing Lead, Professional Services – Human Data",
         "seen": "2027-01-02T00:53:08.218972"
+      },
+      "24d03e8941d405fd": {
+        "title": "North America Vendor Lead, Ads",
+        "seen": "2027-01-02T07:30:12.430120"
+      },
+      "50cf8debe052c74f": {
+        "title": "Strategic Sourcing Leader, Professional Services",
+        "seen": "2027-01-02T07:30:12.430668"
       }
     }
   },
@@ -14967,6 +14967,14 @@
       "ec5428e88199ccad": {
         "title": "Software Engineering Intern (2027 Start) - London",
         "seen": "2027-01-02T00:53:15.648813"
+      },
+      "0bddeabdd02d4fa2": {
+        "title": "Manager, Field Engineering - Strategic Digital Native Business",
+        "seen": "2027-01-02T07:30:14.489236"
+      },
+      "933d4f0b6eaa8dbe": {
+        "title": "Sr. Staff Global Customer Enablement Partnership Lead",
+        "seen": "2027-01-02T07:30:15.808407"
       }
     }
   },
@@ -14977,14 +14985,6 @@
   "5a2d62b08651": {
     "name": "JP Morgan",
     "jobs": {
-      "5d780339b6843e12": {
-        "title": "Asset Management - APAC Vendor Change Management - Associate",
-        "seen": "2026-10-03T04:19:02.213097"
-      },
-      "88f23a4bc0f657c2": {
-        "title": "Compensation Senior Associate",
-        "seen": "2026-10-03T04:19:02.213492"
-      },
       "8abed9c354175850": {
         "title": "Business Relationship Manager Senior Deepening - Vice President",
         "seen": "2026-10-03T14:40:19.883219"
@@ -53800,6 +53800,18 @@
       "2bcd3bce80638192": {
         "title": "J.P. Morgan Wealth Management - Private Client Investment Associate- Temecula, CA",
         "seen": "2027-01-02T00:53:25.397696"
+      },
+      "c3f3616cae01a5ce": {
+        "title": "Business Relationship Manager - Remote",
+        "seen": "2027-01-02T07:30:24.600538"
+      },
+      "8189743956b04d43": {
+        "title": "Not-for-Profit Relationship Manager - Remote",
+        "seen": "2027-01-02T07:30:24.600624"
+      },
+      "4a4bd59ed994bdbc": {
+        "title": "Business Banking Virtual Specialist",
+        "seen": "2027-01-02T07:30:24.600689"
       }
     }
   },
@@ -54527,34 +54539,6 @@
   "254e2cf3723a": {
     "name": "Amazon",
     "jobs": {
-      "286eab8f1e74ae87": {
-        "title": "Software Development Engineer (SDE2), AWS",
-        "seen": "2026-10-03T04:19:15.852861"
-      },
-      "37c3cc75136e98fb": {
-        "title": "Global Category Manager",
-        "seen": "2026-10-03T04:19:17.378538"
-      },
-      "bb790c8892137e01": {
-        "title": "AWS Sr. Account Manager, ISV, Business Applications",
-        "seen": "2026-10-03T04:19:17.378773"
-      },
-      "62a7e904e39850e0": {
-        "title": "【障がい者採用/契約社員】 AWS AI Academy Program, アマゾンウェブサービスジャパン",
-        "seen": "2026-10-03T04:19:17.379062"
-      },
-      "cc89f4bf4054a7cf": {
-        "title": "Senior Technical Program Manager, Amazon Fashion & Fitness (F2) Tech",
-        "seen": "2026-10-03T04:19:18.885568"
-      },
-      "87049b4444b3baec": {
-        "title": "Security Engineer, AWS Security",
-        "seen": "2026-10-03T04:19:18.885832"
-      },
-      "79b3e27ddd61b90c": {
-        "title": "Sr. Security Engineer, Proactive Security",
-        "seen": "2026-10-03T04:19:20.445718"
-      },
       "4e9b8cce22e7ab43": {
         "title": "Site Process Expert, EUSC Process Excellence",
         "seen": "2026-10-03T09:59:50.407732"
@@ -83484,14 +83468,6 @@
   "297cf6f6ebd6": {
     "name": "Stripe",
     "jobs": {
-      "ef4ae97504586840": {
-        "title": "Senior Manager, Sales Development",
-        "seen": "2026-10-03T04:19:28.163145"
-      },
-      "054ceeaeaa5b3e29": {
-        "title": "Software Engineer, Revenue and Financial Automation",
-        "seen": "2026-10-03T04:19:28.163324"
-      },
       "1ed0a85ec802c44f": {
         "title": "Account Executive, AI Startups - Grower",
         "seen": "2026-10-03T09:59:56.469879"
@@ -88203,6 +88179,30 @@
       "ab13e4720d38ce0e": {
         "title": "Data Analyst",
         "seen": "2027-01-01T11:39:11.349369"
+      },
+      "891972d2a823ad1a": {
+        "title": "Engineering Manager, Revenue Foundations",
+        "seen": "2027-01-02T07:30:43.684141"
+      },
+      "20ecafbb804d55d8": {
+        "title": "Events Manager, Event Technology and Registration",
+        "seen": "2027-01-02T07:30:44.997965"
+      },
+      "aa7d8983461a277f": {
+        "title": "Integration Engineer (Chicago)",
+        "seen": "2027-01-02T07:30:44.998410"
+      },
+      "c4f238aaef7acffe": {
+        "title": "Software Engineer, Revenue and Financial Automation",
+        "seen": "2027-01-02T07:30:46.301500"
+      },
+      "df91591a7073925d": {
+        "title": "Specialist Solutions Architect, Crypto",
+        "seen": "2027-01-02T07:30:47.657506"
+      },
+      "7f3a40dc2c859f22": {
+        "title": "Staff Product Manager, Mobile",
+        "seen": "2027-01-02T07:30:47.657894"
       }
     }
   },
